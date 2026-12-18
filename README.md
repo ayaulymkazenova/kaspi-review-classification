@@ -107,7 +107,7 @@ python src/evaluate.py results/predictions/tf_len128_full_s42_test.csv
 
 Or run `notebooks/run_all_colab.ipynb` top to bottom.
 
-**Weights:** LINK (Google Drive / Hugging Face).
+**Weights:** (https://drive.google.com/file/d/1NLPHDfjn-sfR5EqgREKEqGCWFTQtKcwZ/view?usp=share_link)
 
 **Demo:**
 ```bash
