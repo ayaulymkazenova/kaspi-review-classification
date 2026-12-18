@@ -80,8 +80,10 @@ test = real Kaspi reviews: three different sources, so there is no leakage betwe
 
 | Model | val macro-F1 | test macro-F1 (mean ± std, 3 seeds) | test accuracy |
 |---|---|---|---|
-| BiLSTM | | | |
-| DistilBERT multilingual | | | |
+| BiLSTM | 0.327 ± 0.045 | 0.484 ± 0.035 | 0.570 ± 0.037 |
+| DistilBERT multilingual (full fine-tuning) | 0.458 ± 0.011 | 0.549 ± 0.010 | 0.609 ± 0.009 |
+
+Tested choice (seed 42, validation only): full fine-tuning 0.469 vs frozen encoder 0.323 val macro-F1, so full fine-tuning was used.
 
 Plots: `results/plots/`. Every reported number can be recomputed from `results/predictions/*_test.csv`
 with `python src/evaluate.py <file>`. Full run history: `results/experiment_log.csv`.
