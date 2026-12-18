@@ -1,1 +1,1101 @@
-id,text,label,source,author_id,synthetic,label_source
+id,text,label,lang,source,author_id,synthetic,label_source
+s1,"Бағасына сай, ұнады, но цвет не тот прислали.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s2,"Өте ыңғайлы, күнде киемін но размер не подошёл.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s3,"Цена хорошая, бірақ сыртқы түрі ұнамады.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s4,"Сапасы жақсы, өлшемі тура келді. А так качество хорошее.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s5,"Заказала кроссовки. Цвет красивый, качество отличное! Спасибо.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s6,"Қатты ұнады, рақмет но модель другая.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s7,Басқа түс жіберіпті!,wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s8,"Отзыв на кофту. Цвет красивый, но вообще не греет, хотя заявлена как зимняя.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s9,"Пришло быстро, бірақ үлкендеу болды.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s10,"Тез келді, бірақ екі өлшем үлкен келді! Ұнамады.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s11,"Брала юбку мужу. Красивое, как на фото. Рекомендую.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s12,"Брала платье себе. В жизни не такой красивый, как на фото.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s13,Сыдырмасы екінші күні сынды! Өкіндім.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s14,"Алыңыздар, өкінбейсіздер!",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s15,"Пришло быстро, бірақ жеңінің өрнегі басқа.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s16,Аяқты қысып тұр.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s17,Заказала футболку. Всё соответствует описанию. Спасибо продавцу.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s18,Покупала кофту дочке. В плечах узко.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s19,"Вид красивый, бірақ тігісі бір аптада сөгіліп кетті.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s20,"Жолдасыма алдым. Екінші рет алып отырмын, ризамын.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s21,Жіптері шығып тұр. Ұнамады.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s22,Заказала пиджак. Подошва отклеилась через пару недель!,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s23,Жіптері шығып тұр. Қайтарамын.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s24,"Пришло быстро, но сильно маломерит, брала свой размер! Жаль.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s25,"Пуговицы выглядят дёшево, портят весь вид! Не советую.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s26,"Суреттегідей әдемі, но нитки торчат.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s27,"Отзыв на платье. Посадка странная, сидит криво! Жаль.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s28,"Заказываю уже второй раз, довольна, қызыма қатты ұнады.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s29,Покупала куртку дочке. Маломерит на размер!,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s30,"Покупала пиджак дочке. Тёплая и лёгкая, рекомендую!",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s31,Жолдасыма алдым. Аяқты қысып тұр. Кеңес бермеймін.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s32,"Өте ыңғайлы, күнде киемін, но размер не тот.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s33,"Брала пальто мужу. Смотрится как пижама, а не платье. Жаль.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s34,"Отзыв на кофту. Качество хорошее, размер подошёл.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s35,"Пуговицы выглядят дёшево, портят весь вид. Ставлю 3.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s36,"Заказала туфли. Цвет красивый, но посадка странная, сидит криво!",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s37,"Қызыма қатты ұнады, но цвет вообще другой.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s38,"Цвет совсем не как на фото, тусклый.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s39,"Жолдасыма алдым. Бағасына сай, ұнады.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s40,"Сапасы жақсы, өлшемі тура келді но цвет не тот прислали.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s41,"Бағасына сай, ұнады но модель другая.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s42,"Спасибо, всё понравилось, суреттегідей әдемі.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s43,"Өте ыңғайлы, күнде киемін, но большемерит.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s44,"Цвет красивый, бірақ өлшемі кішкентай болып шықты.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s45,"Аяқ киім алдым. Алыңыздар, өкінбейсіздер! Рақмет.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s46,"Қызыма қатты ұнады, но маломерит.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s47,"Цена хорошая, но на фото нежный розовый, а пришёл почти красный.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s48,Покупала джинсы дочке. Молния сломалась на второй день. Пока ношу.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s49,"Брала платье себе. Пуговицы выглядят дёшево, портят весь вид. Пока ношу.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s50,"Пришло быстро, но через неделю носки появились дыры! Ставлю 3.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s51,"Заказывала с длинным рукавом, пришёл с коротким.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s52,"Ткань приятная, но вместо платья прислали юбку! Жаль.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s53,"Брала платье мужу. Вид красивый, но ткань очень тонкая, просвечивает.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s54,"Қызыма пальто алдым. Суреттегі белбеуі жоқ, салынбапты! Қайтарамын.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s55,"Цена хорошая, но вид совсем не тот, что ожидала. Не советую.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s56,Заказала пиджак. Маломерит на размер. Ставлю 3.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s57,"Цвет красивый, но пришла пара разных размеров. Не советую.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s58,"Отзыв на куртку. Заказала 38, пришли 40. Жаль.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s59,"Жылы әрі жеңіл, кеңес беремін, но цвет не тот прислали.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s60,"Тез келді, бірақ түсі күңгірт, ұнамады!",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s61,Жеңі ұзын екен! Қайтарамын.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s62,Прислали другой цвет.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s63,"Материал жёсткий, как картон. Ставлю 3.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s64,Бойыма қысқа! Өкіндім.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s65,"Цвет красивый, качество отличное, өте ыңғайлы, күнде киемін.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s66,Пальто алдым. Етегі тым ұзын! Ұнамады.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s67,"Ткань приятная, бірақ түсі суреттегідей емес.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s68,"Брала джинсы себе. Пришло быстро, но цвет грязноватый, не понравился. Жаль.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s69,Брала футболку себе. Пришла пара разных размеров! Буду возвращать.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s70,Етік алдым. Сыдырмасы екінші күні сынды. Ұнамады.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s71,"Цвет красивый, но заказывала размер M, пришёл XL.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s72,"Брала футболку мужу. Талия завышена, сидит неудобно.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s73,Жолдасыма алдым. Бір айда тесіліп қалды. Қайтарамын.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s74,Брала туфли себе. Сидит идеально! Ставлю 5.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s75,"Түсі әдемі, бірақ иісі қатты, кетпей жатыр. Кеңес бермеймін.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s76,"Қатты ұнады, рақмет но размер не подошёл.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s77,"Ткань приятная, бірақ етегі тым ұзын.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s78,Қызыма қатты ұнады. А так всё супер.,satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s79,"Брала куртку мужу. Фактура ткани на фото другая, вживую некрасиво.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s80,"В целом неплохо, бірақ ұзын жеңді алдым, қысқа жеңді келіпті.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s81,Жолдасыма алдым. Басқа түс жіберіпті.,wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s82,Покупала кроссовки дочке. Размерная сетка не соответствует.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s83,Суреттегідей әдемі но цвет вообще другой.,appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s84,"Суретте әдемі, шын мәнінде онша емес!",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s85,Отзыв на кофту. Сидит идеально. Спасибо.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s86,"Бағасы жақсы, бірақ иығы тар.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s87,"Ткань приятная, бірақ аяққа тар, кигізе алмадым.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s88,"Алғашында ұнады, бірақ суретте әдемі, шын мәнінде онша емес.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s89,"Өте ыңғайлы, күнде киемін но цвет вообще другой.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s90,"Большемерит, взяла свой размер и он висит.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s91,Пуговица оторвалась сразу же! Жаль.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s92,"Қызыма аяқ киім алдым. Тез келді, бірақ үлкендеу болды. Кеңес бермеймін.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s93,Заказала пиджак. В посылке оказалась чужая вещь. Расстроилась.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s94,"Заказывала чёрный, пришёл синий!",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s95,"Қызыма қатты ұнады, но размер не тот.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s96,"Суреттегідей әдемі, но на фото лучше.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s97,"Жейде алдым. Түсі әдемі, бірақ иісі қатты, кетпей жатыр.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s98,"Брала кофту мужу. Размер свой, но жмёт в подъёме! Ставлю 3.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s99,Жуғанда бояуы шығып кетті!,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s100,"Брала туфли мужу. Цена хорошая, но заклёпки отвалились.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s101,Сидит мешком. Расстроилась.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s102,"Носим, всё хорошо. Спасибо.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s103,"Заказала пальто. В груди тесно, а в талии свободно!",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s104,"Ткань приятная, бірақ суреттегі белбеуі жоқ, салынбапты.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s105,"Брала куртку мужу. Ткань приятная, но в груди тесно, а в талии свободно. Ставлю 3.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s106,Жолдасыма алдым. Суреттегіден мүлдем басқа көрінеді.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s107,"Сырты әдемі, бірақ екі аяқ киімнің өлшемі әртүрлі келді. Қайтарамын.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s108,"Брала пиджак мужу. Цена хорошая, но модель на фото с капюшоном, пришла без. Пока ношу.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s109,"Жолдасыма алдым. Матасы өте жұқа, ішін көрсетеді.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s110,Брала пальто себе. Маломерит на размер! Не советую.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s111,"Сапасы жақсы, өлшемі тура келді, но на фото лучше.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s112,"Брала пальто мужу. Обувь узкая, нога не помещается. Ставлю 3.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s113,"Бағасы жақсы, бірақ арзан көрінеді. Кеңес бермеймін.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s114,Заказала пиджак. Пришла совсем другая модель!,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s115,"Вид красивый, но пришла пара разных размеров!",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s116,"Алғашында ұнады, бірақ жеңінің өрнегі басқа. Кеңес бермеймін.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s117,"Қызыма аяқ киім алдым. Тігістері қисық, ұқыпсыз тігілген! Кеңес бермеймін.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s118,"Аяқ киім алдым. Бағасына сай, ұнады.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s119,"В целом неплохо, но большемерит, взяла свой размер и он висит.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s120,"Шалбар алдым. 38 тапсырдым, 40 келді.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s121,"Покупала кроссовки дочке. Красивое, как на фото! Спасибо.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s122,"Заказала куртку. Цена хорошая, но размер в размер не сел, пришлось вернуть! Буду возвращать.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s123,"Бағасына сай, ұнады, но на фото лучше.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s124,"Тез келді, бірақ екі өлшем үлкен келді. Кеңес бермеймін.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s125,Пальто алдым. Басқа түс жіберіпті. Кеңес бермеймін.,wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s126,"Брала кофту мужу. Цвет красивый, но линяет, все вещи окрасила. Ставлю 3.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s127,"Брала свитер мужу. Цвет красивый, качество отличное.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s128,Арзан көрінеді. Кеңес бермеймін.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s129,Жолдасыма алдым. Өкшесі шайқалып тұр. Өкіндім.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s130,"Ұзын жеңді алдым, қысқа жеңді келіпті.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s131,"Түсі әдемі, бірақ жіптері шығып тұр. Қайтарамын.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s132,"Тігістері қисық, ұқыпсыз тігілген. Қайтарамын.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s133,"Брала ботинки себе. Ткань приятная, но размерная сетка не соответствует. Не советую.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s134,"Қызыма етік алдым. Түсі әдемі, бірақ жүні шығып, бәрін былғап жатыр.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s135,"Жүні шығып, бәрін былғап жатыр. Кеңес бермеймін.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s136,"В целом неплохо, бірақ арзан көрінеді.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s137,"На первый взгляд нормально, бірақ түсі күңгірт, ұнамады.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s138,"Қызыма етік алдым. Түсі күңгірт, ұнамады!",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s139,"Қатты ұнады, рақмет, но цвет не тот прислали.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s140,Отзыв на кофту. Пришла совсем другая модель! Ставлю 3.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s141,"Красивое, как на фото! Спасибо.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s142,"Пришло быстро, бірақ түсі суреттегідей емес.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s143,"Заказала пальто. Пришло быстро, но рисунок размытый. Буду возвращать.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s144,"Вид совсем не тот, что ожидала.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s145,"Жолдасыма алдым. Сырты әдемі, бірақ басқа түс жіберіпті.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s146,Отзыв на футболку. Заклёпки отвалились.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s147,"Брала ботинки мужу. Обувь узкая, нога не помещается.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s148,"Цвет красивый, бірақ ұзын жеңді алдым, қысқа жеңді келіпті.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s149,"Жолдасыма алдым. Жылтырауы көп, әдемі емес.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s150,"В целом неплохо, но сильно маломерит, брала свой размер!",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s151,"На первый взгляд нормально, бірақ ұзын жеңді алдым, қысқа жеңді келіпті.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s152,"Жолдасыма алдым. Түсі әдемі, бірақ түсі суреттегідей емес. Кеңес бермеймін.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s153,"Покупала свитер дочке. Вид красивый, но заклёпки отвалились. Жаль.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s154,Брала платье себе. На мой рост коротковат! Расстроилась.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s155,"Қызыма жейде алдым. Қатты ұнады, рақмет!",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s156,Жіптері шығып тұр.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s157,Заказала джинсы. Заклёпки отвалились! Пока ношу.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s158,"Заказала кроссовки. На первый взгляд нормально, но штанины слишком длинные! Пока ношу.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s159,"Ткань приятная, но в груди тесно, а в талии свободно!",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s160,"Брала туфли мужу. Цвет красивый, но размер свой, но жмёт в подъёме.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s161,"Аяқ киім алдым. Сырты әдемі, бірақ түсі сарғыш болып шықты! Өкіндім.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s162,"Түсі әдемі, бірақ қысқалау екен!",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s163,Жолдасыма алдым. Табаны екі аптада желімнен ажырады! Ұнамады.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s164,"Бағасына сай, ұнады но цвет не тот прислали.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s165,"На первый взгляд нормально, бірақ аяққа тар, кигізе алмадым.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s166,"Капюшон маленький, на голову не налезает! Жаль.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s167,Жолдасыма алдым. Өлшемі кішкентай болып шықты! Өкіндім.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s168,Суреттегідей әдемі но на фото лучше.,appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s169,"Вид красивый, но в посылке оказалась чужая вещь.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s170,"Размер в размер, всё хорошо.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s171,"Ткань приятная, бірақ 38 тапсырдым, 40 келді.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s172,Брала куртку себе. Размерная сетка не соответствует. Ставлю 3.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s173,"Қызыма қатты ұнады, но швы кривые.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s174,Қызыма етік алдым. Басқа түс жіберіпті. Ұнамады.,wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s175,Маломерит на размер.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s176,"Сапасы жақсы, өлшемі тура келді. А так рекомендую.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s177,"Етік алдым. Сырты әдемі, бірақ жеңінде тесік бар. Өкіндім.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s178,"Брала туфли себе. В груди тесно, а в талии свободно!",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s179,"Оттенок другой, слишком жёлтый! Пока ношу.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s180,"Ткань приятная, бірақ мүлдем жылытпайды.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s181,"Заказала джинсы. Вид красивый, но фасон некрасивый, смотрится мешковато. Буду возвращать.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s182,"Пришло быстро, бірақ жеңі ұзын екен.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s183,Жолдасыма алдым. Басқа түс жіберіпті!,wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s184,Бәрі сипаттамаға сай келді но размер не подошёл.,size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s185,Всё соответствует описанию. Ставлю 5.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s186,"Покупала свитер дочке. Красивое, как на фото. Ставлю 5.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s187,Покупала пиджак дочке. На ткани затяжки уже из коробки. Пока ношу.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s188,"В целом неплохо, бірақ жеңі ұзын екен.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s189,Суреттегідей әдемі но размер не подошёл.,size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s190,"Цвет красивый, качество отличное!",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s191,"Цвет красивый, бірақ мүлдем басқа үлгі келді.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s192,"Пришло быстро, бірақ өлшемі кішкентай болып шықты.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s193,Брала джинсы себе. Не хватает пуговиц в комплекте! Ставлю 3.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s194,Брала футболку мужу. Прислали другой артикул. Буду возвращать.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s195,"Пришло быстро, но утеплитель сбился в комки. Ставлю 3.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s196,"Пальто алдым. Алыңыздар, өкінбейсіздер.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s197,"Дочке очень понравилось, қатты ұнады, рақмет.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s198,"Покупала кроссовки дочке. Красивое, как на фото. Спасибо.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s199,Резинка лопнула. Жаль.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s200,"Талия завышена, сидит неудобно. Не советую.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s201,"Брала пиджак мужу. Всё отлично, очень довольна.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s202,"Бағасы жақсы, бірақ өрнегі бұлыңғыр. Кеңес бермеймін.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s203,"На первый взгляд нормально, но модель на фото с капюшоном, пришла без!",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s204,Мүлдем басқа үлгі келді. Ұнамады.,wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s205,"Материал жёсткий, как картон. Жаль.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s206,"Заказала кроссовки. Вообще не греет, хотя заявлена как зимняя. Буду возвращать.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s207,"Мужу подошло, спасибо продавцу. Рекомендую.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s208,Қызыма қатты ұнады но размер не подошёл.,size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s209,"Пришло быстро, но в комплекте нет пояса, хотя на фото он есть. Расстроилась.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s210,"Отзыв на юбку. Всё отлично, очень довольна.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s211,Қызыма көйлек алдым. Мүлдем жылытпайды.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s212,"Брала туфли мужу. В комплекте нет пояса, хотя на фото он есть. Ставлю 3.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s213,Етік алдым. Суреттегідей әдемі.,satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s214,"Носим, всё хорошо, сапасы жақсы, өлшемі тура келді.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s215,Размерная сетка не соответствует. Расстроилась.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s216,"Қызыма етік алдым. Сырты әдемі, бірақ өрнегі бұлыңғыр.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s217,"Вид красивый, но в посылке оказалась чужая вещь! Буду возвращать.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s218,Узор на рукавах отличается от узора на спинке. Пока ношу.,appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s219,Сидит идеально.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s220,Брала кроссовки себе. Лучшая покупка за этот год! Ставлю 5.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s221,"Өз өлшемімді алдым, бірақ сыймады. Қайтарамын.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s222,"Сидит идеально, қызыма қатты ұнады.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s223,"Брала кроссовки мужу. Мужу подошло, спасибо продавцу. Рекомендую.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s224,"Цвет красивый, бірақ үлкендеу болды.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s225,"Заказала пальто. Принт бледный, на картинке был ярче! Пока ношу.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s226,Стелька съехала и натирает.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s227,"Пришло быстро, бірақ жүні шығып, бәрін былғап жатыр.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s228,"Жолдасыма алдым. Матасы қатты, денені тітіркендіреді. Өкіндім.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s229,"Цвет красивый, бірақ суретте әдемі, шын мәнінде онша емес.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s230,Суреттегідей әдемі. А так рекомендую.,satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s231,"Брала кофту мужу. На первый взгляд нормально, но узор на рукавах отличается от узора на спинке. Ставлю 3.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s232,"Брала куртку мужу. Мужу подошло, спасибо продавцу.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s233,"38 тапсырдым, 40 келді!",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s234,"Отзыв на куртку. Оттенок другой, слишком жёлтый. Жаль.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s235,Лучшая покупка за этот год.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s236,"Қатты ұнады, рақмет но большемерит.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s237,"Отзыв на туфли. Качество хорошее, размер подошёл! Спасибо продавцу.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s238,"Цвет красивый, бірақ жүні шығып, бәрін былғап жатыр.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s239,"Тез келді, бірақ жуғанда бояуы шығып кетті. Кеңес бермеймін.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s240,"Цена хорошая, бірақ үлкендеу болды.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s241,"Цена хорошая, но ткань колючая, носить невозможно. Расстроилась.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s242,Түсі сарғыш болып шықты. Ұнамады.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s243,"Жылы әрі жеңіл, кеңес беремін, но цвет вообще другой.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s244,"Етік алдым. Аяққа тар, кигізе алмадым!",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s245,"Бағасы жақсы, бірақ өкшесі шайқалып тұр!",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s246,Пальто алдым. Үлкендеу болды! Кеңес бермеймін.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s247,Қызыма қатты ұнады. А так качество хорошее.,satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s248,"Заказала туфли. Цена хорошая, но цвет совсем не как на фото, тусклый.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s249,"Бағасына сай, ұнады. А так рекомендую.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s250,"Сильно маломерит, брала свой размер.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s251,"Заказала юбку. Цвет красивый, но после первой стирки села и вся в катышках. Ставлю 3.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s252,"На первый взгляд нормально, бірақ киген кезде әдемі көрінбейді.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s253,"Пальто алдым. Түсі әдемі, бірақ жуғанда бояуы шығып кетті. Кеңес бермеймін.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s254,"На фото выглядит дороже, в жизни простенько! Буду возвращать.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s255,"Ткань приятная, бірақ жеңі ұзын екен.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s256,Жолдасыма алдым. Сыдырмасы екінші күні сынды.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s257,"Аяқ киім алдым. Қара тапсырыс бердім, көк келді. Ұнамады.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s258,"Шалбар алдым. Ұзын жеңді алдым, қысқа жеңді келіпті. Кеңес бермеймін.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s259,"Шалбар алдым. Жүні шығып, бәрін былғап жатыр.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s260,Бәрі сипаттамаға сай келді но модель другая.,wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s261,"Вид красивый, бірақ 38 тапсырдым, 40 келді.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s262,"Покупала джинсы дочке. Пришло быстро, но пуговицы выглядят дёшево, портят весь вид! Ставлю 3.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s263,"Сапасы жақсы, өлшемі тура келді.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s264,"Цвет красивый, бірақ белі кең, кеудесі тар.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s265,"Шалбар алдым. 38 тапсырдым, 40 келді. Өкіндім.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s266,"На первый взгляд нормально, бірақ қысқалау екен.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s267,"Брала юбку мужу. Талия завышена, сидит неудобно. Ставлю 3.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s268,"Качество хорошее, размер подошёл, өте ыңғайлы, күнде киемін.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s269,"На первый взгляд нормально, бірақ өлшемі тапсырыс бергенімдей емес, басқасы келді.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s270,"Заказала пальто. Цвет красивый, но молния сломалась на второй день!",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s271,Покупала пальто дочке. Ткань приятная к телу. Спасибо продавцу.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s272,"Отзыв на туфли. Вид совсем не тот, что ожидала! Буду возвращать.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s273,Брала кофту мужу. Пришла совсем другая модель. Пока ношу.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s274,"В целом неплохо, бірақ киген кезде әдемі көрінбейді.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s275,"Заказала туфли. Фактура ткани на фото другая, вживую некрасиво!",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s276,"Алғашында ұнады, бірақ түсі сарғыш болып шықты. Ұнамады.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s277,"Жылы әрі жеңіл, кеңес беремін, но размер не тот.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s278,"Қатты ұнады, рақмет, но качество ужас.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s279,"Брала футболку мужу. Модель на фото с капюшоном, пришла без. Пока ношу.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s280,Штанины слишком длинные. Ставлю 3.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s281,"Алғашында ұнады, бірақ басқа түс жіберіпті.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s282,"Етік алдым. Тез келді, бірақ жуғанда бояуы шығып кетті.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s283,Сидит мешком. Пока ношу.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s284,Брала платье себе. Лучшая покупка за этот год.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s285,"Красивое, как на фото.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s286,"Сапасы жақсы, өлшемі тура келді. А так всё супер.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s287,"Покупала ботинки дочке. Цена хорошая, но смотрится как пижама, а не платье! Не советую.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s288,Қызыма етік алдым. Өрнегі бұлыңғыр! Өкіндім.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s289,"Покупала ботинки дочке. Цвет красивый, но через неделю носки появились дыры.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s290,"Брала кофту себе. Спасибо, всё понравилось. Рекомендую.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s291,"Брала куртку мужу. Размер в размер, всё хорошо! Рекомендую.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s292,"Модель на фото с капюшоном, пришла без. Не советую.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s293,"Сырты әдемі, бірақ суреттегі белбеуі жоқ, салынбапты. Өкіндім.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s294,"Талия завышена, сидит неудобно! Не советую.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s295,"Брала туфли мужу. Качество хорошее, размер подошёл. Рекомендую.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s296,"Отзыв на свитер. На фото нежный розовый, а пришёл почти красный.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s297,"Брала пиджак мужу. Ткань приятная, но заказала 38, пришли 40. Не советую.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s298,"Вид красивый, но через неделю носки появились дыры. Пока ношу.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s299,Брала джинсы мужу. Пришла совсем другая модель. Ставлю 3.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s300,"Заказала футболку. Строчка кривая, нитки висят. Не советую.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s301,"Бағасына сай, ұнады но маломерит.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s302,"Ткань приятная, бірақ арзан көрінеді.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s303,"Қызыма пальто алдым. Бағасы жақсы, бірақ иісі қатты, кетпей жатыр.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s304,"Сырты әдемі, бірақ ұзын жеңді алдым, қысқа жеңді келіпті.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s305,Түсі сарғыш болып шықты! Кеңес бермеймін.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s306,Жеңі ұзын екен. Өкіндім.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s307,"Шалбар алдым. Матасы өте жұқа, ішін көрсетеді! Өкіндім.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s308,"Алғашында ұнады, бірақ сыртқы түрі ұнамады!",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s309,"Цвет красивый, бірақ өлшемі тапсырыс бергенімдей емес, басқасы келді.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s310,Отзыв на джинсы. Лучшая покупка за этот год. Спасибо.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s311,"Цена хорошая, бірақ аяққа тар, кигізе алмадым.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s312,"Брала ботинки себе. Мужу подошло, спасибо продавцу! Ставлю 5.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s313,"Өте ыңғайлы, күнде киемін. А так рекомендую.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s314,Қызыма жейде алдым. Жеңінің өрнегі басқа! Кеңес бермеймін.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s315,"Размер свой, но жмёт в подъёме! Не советую.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s316,"Алғашында ұнады, бірақ үлкендеу болды. Өкіндім.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s317,"Бағасы жақсы, бірақ бірінші жуғаннан кейін отырып қалды. Өкіндім.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s318,"Жолдасыма алдым. Түсі әдемі, бірақ басқа тауар келді. Өкіндім.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s319,"Брала футболку мужу. Цвет грязноватый, не понравился. Буду возвращать.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s320,"Суреттегідей әдемі, но цвет вообще другой.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s321,"Ткань приятная, но на ткани затяжки уже из коробки!",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s322,Заказала юбку. Пришла пара разных размеров!,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s323,"Бағасына сай, ұнады, но размер не подошёл.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s324,Жейде алдым. Былғарысы жарылып кетті. Қайтарамын.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s325,Жолдасыма алдым. Киген кезде әдемі көрінбейді. Ұнамады.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s326,"Пришло быстро, бірақ өкшесі шайқалып тұр.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s327,"Сырты әдемі, бірақ сапасы өте нашар, ақшаға тұрмайды! Өкіндім.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s328,"Қатты ұнады, рақмет. А так всё супер.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s329,Прислали другой артикул. Жаль.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s330,"Өте ыңғайлы, күнде киемін.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s331,"Пальто алдым. Тез келді, бірақ мүлдем жылытпайды!",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s332,Суреттегідей әдемі но модель другая.,wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s333,"Цена хорошая, бірақ суреттегіден мүлдем басқа көрінеді.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s334,Маломерит на размер. Расстроилась.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s335,"На первый взгляд нормально, бірақ арзан көрінеді.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s336,"Жылы әрі жеңіл, кеңес беремін но швы кривые.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s337,"Өте ыңғайлы, күнде киемін. А так качество хорошее.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s338,"Белі кең, кеудесі тар. Кеңес бермеймін.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s339,"На первый взгляд нормально, бірақ 38 тапсырдым, 40 келді.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s340,"Брала кофту мужу. Тёплая и лёгкая, рекомендую!",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s341,"Қатты ұнады, рақмет, но цвет вообще другой.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s342,Жолдасыма алдым. Өкшесі шайқалып тұр. Кеңес бермеймін.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s343,"Размер в размер, всё хорошо, екінші рет алып отырмын, ризамын.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s344,"Покупала кроссовки дочке. Пришло быстро, но размер в размер не сел, пришлось вернуть!",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s345,"Түсі әдемі, бірақ түсі сарғыш болып шықты!",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s346,"Қатты ұнады, рақмет.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s347,Басқа тауар келді. Өкіндім.,wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s348,Мүлдем басқа үлгі келді! Ұнамады.,wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s349,"Заказывала размер M, пришёл XL! Ставлю 3.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s350,"Өз өлшемімді алдым, бірақ сыймады! Кеңес бермеймін.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s351,"Заказала джинсы. Вид красивый, но в комплекте нет пояса, хотя на фото он есть! Буду возвращать.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s352,"Покупала кофту дочке. Размер не тот, что в заказе.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s353,Бойыма қысқа. Кеңес бермеймін.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s354,Жолдасыма алдым. Жеңінің өрнегі басқа. Ұнамады.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s355,"Вид красивый, но заказывала размер M, пришёл XL! Ставлю 3.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s356,Покупала туфли дочке. Пуговица оторвалась сразу же! Жаль.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s357,Жейде алдым. Бойыма қысқа.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s358,"Сапасы жақсы, өлшемі тура келді но цвет вообще другой.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s359,Брала ботинки себе. Нитки торчат по всем швам. Жаль.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s360,"На первый взгляд нормально, бірақ сыртқы түрі ұнамады.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s361,"Заказала юбку. Выглядит дёшево, блестит.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s362,"Заказала джинсы. На первый взгляд нормально, но вживую смотрится по-колхозному.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s363,"Қатты ұнады, рақмет, но модель другая.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s364,"Алғашында ұнады, бірақ суреттегі белбеуі жоқ, салынбапты! Қайтарамын.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s365,"Оттенок другой, слишком жёлтый.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s366,Жолдасыма алдым. Түсі суреттегідей емес. Кеңес бермеймін.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s367,"Жолдасыма алдым. Тез келді, бірақ белі кең, кеудесі тар.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s368,"Аяққа тар, кигізе алмадым. Ұнамады.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s369,"На первый взгляд нормально, но в комплекте нет пояса, хотя на фото он есть!",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s370,Заказала свитер. Вместо платья прислали юбку.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s371,"Покупала платье дочке. Обувь узкая, нога не помещается. Жаль.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s372,"Советую, не пожалеете!",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s373,Бойыма қысқа.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s374,Қызыма қатты ұнады но модель другая.,wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s375,"Бағасы жақсы, бірақ мүлдем басқа үлгі келді! Кеңес бермеймін.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s376,"Заказала свитер. Фасон другой, не тот, что на странице товара. Ставлю 3.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s377,"Заказала юбку. Вид красивый, но строчка кривая, нитки висят! Пока ношу.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s378,"Брала пальто себе. Мужу подошло, спасибо продавцу! Ставлю 5.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s379,"Заказала кофту. В жизни не такой красивый, как на фото. Ставлю 3.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s380,Жолдасыма алдым. Өкшесі шайқалып тұр! Қайтарамын.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s381,"Сапасы жақсы, өлшемі тура келді, но размер не подошёл.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s382,Сыдырмасы екінші күні сынды! Қайтарамын.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s383,"Покупала куртку дочке. Ткань приятная, но на фото нежный розовый, а пришёл почти красный. Не советую.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s384,"Аяқ киім алдым. Өз өлшемімді алдым, бірақ сыймады.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s385,Заказала кофту. Вживую смотрится по-колхозному! Ставлю 3.,appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s386,"Брала туфли себе. В груди тесно, а в талии свободно! Не советую.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s387,Қызыма қатты ұнады но качество ужас.,quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s388,"Линяет, все вещи окрасила. Расстроилась.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s389,"Советую, не пожалеете. Спасибо продавцу.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s390,"Жолдасыма алдым. Түсі әдемі, бірақ тігістері қисық, ұқыпсыз тігілген.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s391,"Брала джинсы мужу. Посадка странная, сидит криво.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s392,"Жылы әрі жеңіл, кеңес беремін, но на фото лучше.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s393,"Заказала пальто. Заказывала размер M, пришёл XL.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s394,Қызыма қатты ұнады. Рақмет.,satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s395,Штанины слишком длинные.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s396,Брала пальто себе. Пришла пара разных размеров! Жаль.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s397,"Отзыв на кофту. Пришло быстро, но на мой рост коротковат.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s398,"Материал дешёвая синтетика, тело не дышит. Расстроилась.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s399,"Бағасы жақсы, бірақ қысқалау екен.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s400,Брала туфли мужу. Пришла пара разных размеров. Буду возвращать.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s401,"Отзыв на свитер. Красивое, как на фото.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s402,Пришла пара разных размеров! Расстроилась.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s403,Дочке очень понравилось! Спасибо продавцу.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s404,"Отзыв на кроссовки. Цена хорошая, но в груди тесно, а в талии свободно. Не советую.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s405,"Цена хорошая, бірақ бойыма қысқа.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s406,Иығы тар.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s407,"Алыңыздар, өкінбейсіздер. Сатушыға рақмет.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s408,"Выглядит дёшево, блестит.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s409,"Брала куртку себе. Спасибо, всё понравилось. Спасибо продавцу.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s410,Покупала пиджак дочке. В посылке оказалась чужая вещь. Жаль.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s411,"Етік алдым. Алғашында ұнады, бірақ жуғанда бояуы шығып кетті! Өкіндім.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s412,"Цена хорошая, бірақ басқа тауар келді.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s413,"Өте ыңғайлы, күнде киемін, но размер не подошёл.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s414,Брала ботинки себе. На ткани затяжки уже из коробки! Не советую.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s415,Суреттегідей әдемі но швы кривые.,quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s416,Отзыв на платье. Сидит идеально. Спасибо.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s417,Отзыв на куртку. Пришла совсем другая модель.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s418,"Қызыма пальто алдым. Екінші рет алып отырмын, ризамын.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s419,Покупала ботинки дочке. Кожзам потрескался через месяц!,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s420,Жолдасыма алдым. Киген кезде әдемі көрінбейді.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s421,Заказала туфли. Пух лезет отовсюду. Ставлю 3.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s422,"Аяқ киім алдым. 38 тапсырдым, 40 келді. Кеңес бермеймін.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s423,"Бағасына сай, ұнады, но модель другая.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s424,"Отзыв на пиджак. Пришло быстро, но сильно маломерит, брала свой размер.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s425,"Брала платье мужу. Очень удобные, ношу каждый день! Спасибо.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s426,"На первый взгляд нормально, но смотрится как пижама, а не платье.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s427,Жолдасыма алдым. Жеңінде тесік бар.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s428,"Цвет красивый, но фасон другой, не тот, что на странице товара. Расстроилась.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s429,"Бағасына сай, ұнады но на фото лучше.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s430,Покупала куртку дочке. Шов на боку разошёлся через неделю. Расстроилась.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s431,"Пальто алдым. Сырты әдемі, бірақ жіптері шығып тұр.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s432,"Ұзын жеңді алдым, қысқа жеңді келіпті!",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s433,"Пришло быстро, бірақ сыртқы түрі ұнамады.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s434,"Заказала свитер. На фото выглядит дороже, в жизни простенько. Жаль.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s435,"Қызыма жейде алдым. Аяққа тар, кигізе алмадым.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s436,"Жолдасыма алдым. Түсі әдемі, бірақ суретте әдемі, шын мәнінде онша емес.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s437,"Всё отлично, очень довольна. Спасибо продавцу.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s438,"Аяқ киім алдым. Түсі әдемі, бірақ арзан көрінеді!",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s439,"Жылы әрі жеңіл, кеңес беремін но цвет вообще другой.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s440,"Бағасына сай, ұнады. А так всё супер.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s441,Жуғанда бояуы шығып кетті. Өкіндім.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s442,Шалбар алдым. Басқа түс жіберіпті. Өкіндім.,wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s443,Жолдасыма алдым. Мүлдем басқа үлгі келді. Қайтарамын.,wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s444,"В целом неплохо, бірақ түймесі бірден үзіліп түсті.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s445,"Алғашында ұнады, бірақ арзан көрінеді. Кеңес бермеймін.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s446,"Цена хорошая, бірақ өлшемі кішкентай болып шықты.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s447,"Суреттегідей әдемі, но качество ужас.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s448,"Жолдасыма алдым. Өте ыңғайлы, күнде киемін!",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s449,"На первый взгляд нормально, бірақ басқа тауар келді.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s450,Отзыв на кофту. Маломерит на размер. Жаль.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s451,Отзыв на юбку. За такую цену просто супер. Ставлю 5.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s452,Заказала пиджак. Пришла пара разных размеров.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s453,Брала пальто мужу. Штанины слишком длинные. Пока ношу.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s454,"Тез келді, бірақ қара тапсырыс бердім, көк келді!",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s455,Қызыма аяқ киім алдым. Басқа түс жіберіпті!,wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s456,Пришла пара разных размеров. Жаль.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s457,Дочке очень понравилось. Спасибо.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s458,"Бәрі сипаттамаға сай келді, но модель другая.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s459,Басқа түс жіберіпті.,wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s460,"Покупала пиджак дочке. Смотрится как пижама, а не платье.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s461,"Пришло быстро, бірақ басқа тауар келді.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s462,"Өте ыңғайлы, күнде киемін!",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s463,"На первый взгляд нормально, бірақ қара тапсырыс бердім, көк келді.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s464,"Вид красивый, бірақ үлкендеу болды.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s465,Маломерит на размер. Ставлю 3.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s466,Брала куртку себе. Дочке очень понравилось.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s467,"Сапасы жақсы, өлшемі тура келді но модель другая.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s468,Пуговица оторвалась сразу же. Ставлю 3.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s469,"Отзыв на джинсы. Цвет красивый, но пришла совсем другая модель. Ставлю 3.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s470,"Заказала пальто. Пришло быстро, но заказывала с длинным рукавом, пришёл с коротким.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s471,"Түсі әдемі, бірақ өрнегі бұлыңғыр. Кеңес бермеймін.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s472,"Қызыма көйлек алдым. Түсі күңгірт, ұнамады! Ұнамады.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s473,"Тез келді, бірақ мүлдем басқа үлгі келді. Қайтарамын.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s474,Покупала джинсы дочке. Каблук шатается. Не советую.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s475,Шалбар алдым. Жеңі ұзын екен.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s476,"Спасибо, всё понравилось, қатты ұнады, рақмет.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s477,"Сапасы жақсы, өлшемі тура келді, но нитки торчат.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s478,"Брала футболку себе. Вообще не греет, хотя заявлена как зимняя.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s479,"Жолдасыма алдым. Бағасына сай, ұнады. Сатушыға рақмет.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s480,"Вид красивый, но не хватает пуговиц в комплекте. Пока ношу.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s481,"Белі кең, кеудесі тар. Ұнамады.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s482,"Пришло быстро, бірақ басқа түс жіберіпті.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s483,"Вид красивый, но пуговицы выглядят дёшево, портят весь вид. Жаль.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s484,"Заказала футболку. Вид красивый, но линяет, все вещи окрасила! Пока ношу.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s485,"Аяқ киім алдым. Аяққа тар, кигізе алмадым! Қайтарамын.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s486,"Суреттегідей әдемі, но маломерит.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s487,"Етік алдым. Сапасы жақсы, өлшемі тура келді.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s488,"Қызыма жейде алдым. Тігістері қисық, ұқыпсыз тігілген! Қайтарамын.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s489,"Жылы әрі жеңіл, кеңес беремін но цвет не тот прислали.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s490,Отзыв на платье. В посылке оказалась чужая вещь.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s491,Бірінші жуғаннан кейін отырып қалды.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s492,"Цвет красивый, бірақ түсі күңгірт, ұнамады.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s493,"Қызыма қатты ұнады, но на фото лучше.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s494,"На фото выглядит дороже, в жизни простенько.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s495,"Покупала кофту дочке. Ткань приятная, но пришла совсем другая модель. Расстроилась.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s496,"Брала джинсы себе. В комплекте нет пояса, хотя на фото он есть. Пока ношу.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s497,"Обувь узкая, нога не помещается. Ставлю 3.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s498,"Отзыв на кофту. В груди тесно, а в талии свободно.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s499,"Шалбар алдым. Суретте әдемі, шын мәнінде онша емес.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s500,"Матасы өте жұқа, ішін көрсетеді!",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s501,"Жылтырауы көп, әдемі емес. Кеңес бермеймін.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s502,"Отзыв на юбку. В жизни не такой красивый, как на фото! Расстроилась.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s503,Заказала ботинки. Через неделю носки появились дыры!,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s504,"Жылы әрі жеңіл, кеңес беремін но на фото лучше.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s505,Үлкендеу болды. Кеңес бермеймін.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s506,"На первый взгляд нормально, бірақ суретте әдемі, шын мәнінде онша емес.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s507,"Пришло быстро, но на мой рост коротковат. Буду возвращать.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s508,Қызыма аяқ киім алдым. Суреттегідей әдемі!,satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s509,"Цвет красивый, бірақ 38 тапсырдым, 40 келді.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s510,Көйлек алдым. Өлшемі кішкентай болып шықты.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s511,"В груди тесно, а в талии свободно! Буду возвращать.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s512,"Вид красивый, но цвет совсем не как на фото, тусклый. Жаль.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s513,"Советую, не пожалеете, түсі әдемі, сапасы керемет.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s514,"Цена хорошая, бірақ арзан көрінеді.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s515,"Очень удобные, ношу каждый день.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s516,"Көйлек алдым. Жылтырауы көп, әдемі емес.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s517,"Белі кең, кеудесі тар. Өкіндім.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s518,"Отзыв на ботинки. Цвет красивый, но фасон другой, не тот, что на странице товара. Пока ношу.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s519,"Қызыма аяқ киім алдым. Тез келді, бірақ жеңі ұзын екен. Өкіндім.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s520,Брала кофту мужу. Не хватает пуговиц в комплекте.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s521,Жуғанда бояуы шығып кетті! Кеңес бермеймін.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s522,"Сапасы жақсы, өлшемі тура келді! Кеңес беремін.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s523,"Заказала джинсы. Размер в размер, всё хорошо!",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s524,"Отзыв на кофту. Вид красивый, но пришла пара разных размеров! Не советую.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s525,"Покупала кофту дочке. Красивое, как на фото! Ставлю 5.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s526,"Ткань приятная, бірақ өкшесі шайқалып тұр.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s527,"Всё отлично, очень довольна, сатушыға рақмет, бәрі жақсы.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s528,"Размер не тот, что в заказе.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s529,Брала юбку мужу. Маломерит на размер. Жаль.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s530,"Цена хорошая, бірақ түсі суреттегідей емес.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s531,Түсі сарғыш болып шықты!,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s532,Заказала ботинки. Пух лезет отовсюду! Пока ношу.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s533,Шов на боку разошёлся через неделю.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s534,"Қызыма етік алдым. Алғашында ұнады, бірақ бойыма қысқа. Қайтарамын.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s535,Заказала платье. Резинка лопнула. Ставлю 3.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s536,"Сырты әдемі, бірақ түсі күңгірт, ұнамады. Қайтарамын.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s537,Бәрі сипаттамаға сай келді но цвет не тот прислали.,wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s538,"Покупала пиджак дочке. Ткань приятная, но узор на рукавах отличается от узора на спинке. Пока ношу.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s539,Узор на рукавах отличается от узора на спинке!,appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s540,"Очень удобные, ношу каждый день, екінші рет алып отырмын, ризамын.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s541,"Заказывала с длинным рукавом, пришёл с коротким! Не советую.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s542,"Суреттегі белбеуі жоқ, салынбапты!",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s543,"Отзыв на джинсы. Принт бледный, на картинке был ярче. Расстроилась.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s544,"Цена хорошая, бірақ өкшесі шайқалып тұр.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s545,"Өте ыңғайлы, күнде киемін но на фото лучше.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s546,Етік алдым. Түймесі бірден үзіліп түсті. Ұнамады.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s547,"Бағасы жақсы, бірақ жіптері шығып тұр!",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s548,"Сапасы өте нашар, ақшаға тұрмайды. Өкіндім.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s549,"Строчка кривая, нитки висят. Расстроилась.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s550,"На первый взгляд нормально, бірақ жеңінің өрнегі басқа.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s551,"Покупала джинсы дочке. В жизни не такой красивый, как на фото.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s552,Суреттегідей әдемі но цвет не тот прислали.,wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s553,"Бағасына сай, ұнады, но размер не тот.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s554,Рукава слишком длинные. Жаль.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s555,"Брала пальто себе. Принт бледный, на картинке был ярче!",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s556,"Покупала свитер дочке. Цвет красивый, качество отличное. Ставлю 5.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s557,"Принт бледный, на картинке был ярче. Буду возвращать.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s558,"Қызыма жейде алдым. 38 тапсырдым, 40 келді.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s559,"Жолдасыма алдым. Алғашында ұнады, бірақ жуғанда бояуы шығып кетті! Кеңес бермеймін.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s560,Бәрі сипаттамаға сай келді!,satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s561,"Заказала кроссовки. Ткань приятная, но узор на рукавах отличается от узора на спинке! Буду возвращать.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s562,Көйлек алдым. Екі өлшем үлкен келді.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s563,"Брала кроссовки себе. Цвет красивый, но дырка на рукаве.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s564,"Тез келді, бірақ аяқты қысып тұр. Қайтарамын.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s565,"Брала юбку себе. В комплекте нет пояса, хотя на фото он есть.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s566,"Бағасына сай, ұнады но нитки торчат.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s567,Брала пальто мужу. Рукава слишком длинные. Расстроилась.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s568,"Заказала туфли. Материал дешёвая синтетика, тело не дышит. Ставлю 3.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s569,"Ткань приятная, но после первой стирки села и вся в катышках.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s570,"Цвет красивый, бірақ басқа түс жіберіпті.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s571,"В жизни не такой красивый, как на фото.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s572,"Қызыма аяқ киім алдым. Сатушыға рақмет, бәрі жақсы. Рақмет.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s573,Покупала пальто дочке. В посылке оказалась чужая вещь! Пока ношу.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s574,Брала пальто мужу. Вживую смотрится по-колхозному! Пока ношу.,appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s575,Қызыма етік алдым. Жуғанда бояуы шығып кетті!,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s576,"Цена хорошая, бірақ тігістері қисық, ұқыпсыз тігілген.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s577,Үлкендеу болды!,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s578,"Цвет красивый, бірақ қара тапсырыс бердім, көк келді.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s579,"Өте ыңғайлы, күнде киемін но маломерит.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s580,"Отзыв на платье. Ткань приятная, но после стирки растянулась и потеряла форму! Не советую.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s581,"Цвет красивый, бірақ иығы тар.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s582,"Бәрі сипаттамаға сай келді, но на фото лучше.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s583,"Ткань приятная, но размер свой, но жмёт в подъёме. Ставлю 3.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s584,"Өте ыңғайлы, күнде киемін но большемерит.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s585,"Бағасы жақсы, бірақ ұзын жеңді алдым, қысқа жеңді келіпті.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s586,Брала кофту себе. В бёдрах тесно.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s587,"Қызыма етік алдым. Жылы әрі жеңіл, кеңес беремін!",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s588,"Қатты ұнады, рақмет, но нитки торчат.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s589,Вживую смотрится по-колхозному.,appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s590,"Брала платье мужу. Ткань приятная, но рисунок размытый. Жаль.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s591,"Қатты ұнады, рақмет. А так качество хорошее.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s592,"Түсі әдемі, бірақ түсі сарғыш болып шықты.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s593,"Брала пальто себе. Цвет грязноватый, не понравился. Буду возвращать.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s594,"Қызыма аяқ киім алдым. Сырты әдемі, бірақ суреттегі белбеуі жоқ, салынбапты. Кеңес бермеймін.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s595,"Түсі әдемі, сапасы керемет. Кеңес беремін.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s596,"Жолдасыма алдым. Суретте әдемі, шын мәнінде онша емес!",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s597,"Покупала джинсы дочке. Ткань приятная, но выглядит дёшево, блестит! Расстроилась.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s598,"На фото выглядит дороже, в жизни простенько. Буду возвращать.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s599,"Качество хорошее, размер подошёл!",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s600,"Покупала платье дочке. Пришло быстро, но кожзам потрескался через месяц. Буду возвращать.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s601,Заказала туфли. Размерная сетка не соответствует. Расстроилась.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s602,"Выглядит дёшево, блестит. Пока ношу.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s603,"Брала кроссовки себе. Очень удобные, ношу каждый день.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s604,"В комплекте нет пояса, хотя на фото он есть.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s605,Брала кроссовки себе. Рукава слишком длинные! Буду возвращать.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s606,"Брала пиджак мужу. На первый взгляд нормально, но в жизни не такой красивый, как на фото! Не советую.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s607,После первой стирки села и вся в катышках. Жаль.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s608,Қызыма аяқ киім алдым. Қысқалау екен. Кеңес бермеймін.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s609,"Лучшая покупка за этот год, сатушыға рақмет, бәрі жақсы.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s610,"В целом неплохо, бірақ суреттегі белбеуі жоқ, салынбапты.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s611,"На первый взгляд нормально, но на фото нежный розовый, а пришёл почти красный! Жаль.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s612,"Етік алдым. Түсі әдемі, бірақ суреттегіден мүлдем басқа көрінеді. Ұнамады.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s613,"Брала кофту себе. Цвет совсем не как на фото, тусклый. Буду возвращать.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s614,"Ткань приятная, бірақ жуғанда бояуы шығып кетті.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s615,"Брала кофту себе. Качество ужасное, деньги на ветер! Пока ношу.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s616,"Фасон другой, не тот, что на странице товара. Жаль.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s617,"Брала джинсы мужу. Пришло быстро, но заказывала с длинным рукавом, пришёл с коротким! Не советую.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s618,"Ткань приятная, бірақ мүлдем басқа үлгі келді.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s619,"Тез келді, бірақ өз өлшемімді алдым, бірақ сыймады.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s620,"Бағасына сай, ұнады, но цвет вообще другой.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s621,Брала туфли себе. Через неделю носки появились дыры. Пока ношу.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s622,"Қызыма жейде алдым. Сапасы жақсы, өлшемі тура келді.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s623,Жолдасыма алдым. Етегі тым ұзын! Өкіндім.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s624,"Брала куртку себе. Фактура ткани на фото другая, вживую некрасиво! Буду возвращать.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s625,"Оттенок другой, слишком жёлтый. Буду возвращать.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s626,"Қызыма пальто алдым. Сатушыға рақмет, бәрі жақсы!",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s627,"Алғашында ұнады, бірақ иісі қатты, кетпей жатыр.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s628,"Жолдасыма алдым. Иісі қатты, кетпей жатыр!",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s629,"Брала кофту себе. Ткань приятная, но прислали другой цвет.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s630,За такую цену просто супер!,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s631,"Пришло быстро, бірақ етегі тым ұзын.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s632,Жеңінің өрнегі басқа. Қайтарамын.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s633,"Жылы әрі жеңіл, кеңес беремін но нитки торчат.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s634,"Бағасы жақсы, бірақ басқа тауар келді! Ұнамады.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s635,Былғарысы жарылып кетті. Ұнамады.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s636,"Заказала пиджак. Пришло быстро, но дырка на рукаве! Ставлю 3.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s637,Бәрі сипаттамаға сай келді но большемерит.,size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s638,"Покупала юбку дочке. Вид красивый, но пуговицы выглядят дёшево, портят весь вид! Расстроилась.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s639,"Брала футболку мужу. Строчка кривая, нитки висят. Расстроилась.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s640,"Брала платье мужу. Заказываю уже второй раз, довольна! Ставлю 5.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s641,Былғарысы жарылып кетті. Кеңес бермеймін.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s642,Всё соответствует описанию! Спасибо.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s643,"Качество ужасное, деньги на ветер. Буду возвращать.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s644,Жолдасыма алдым. Бірінші жуғаннан кейін отырып қалды. Өкіндім.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s645,"Отзыв на футболку. Вид красивый, но строчка кривая, нитки висят! Расстроилась.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s646,"Заказала куртку. Заказала 38, пришли 40. Жаль.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s647,Пришла совсем другая модель. Ставлю 3.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s648,"Брала свитер мужу. В целом неплохо, но заказывала с длинным рукавом, пришёл с коротким. Ставлю 3.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s649,"Алғашында ұнады, бірақ 38 тапсырдым, 40 келді. Өкіндім.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s650,"Жылы әрі жеңіл, кеңес беремін. Кеңес беремін.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s651,"Покупала ботинки дочке. Заказывала с длинным рукавом, пришёл с коротким.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s652,"Покупала кофту дочке. На первый взгляд нормально, но в длину короткий. Жаль.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s653,"Цена хорошая, бірақ бірінші жуғаннан кейін отырып қалды.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s654,"Брала платье мужу. Заказывала размер M, пришёл XL. Буду возвращать.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s655,"Брала свитер себе. На фото нежный розовый, а пришёл почти красный. Не советую.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s656,"Вид красивый, но на ткани затяжки уже из коробки. Расстроилась.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s657,Жолдасыма алдым. Өлшемі кішкентай болып шықты.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s658,Түсі суреттегідей емес.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s659,"Көйлек алдым. Түсі әдемі, бірақ өлшемі тапсырыс бергенімдей емес, басқасы келді. Кеңес бермеймін.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s660,"Цвет красивый, бірақ сыртқы түрі ұнамады.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s661,Брала пальто мужу. За такую цену просто супер.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s662,"Жолдасыма алдым. Тез келді, бірақ түсі суреттегідей емес! Ұнамады.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s663,"Брала джинсы мужу. Цвет совсем не как на фото, тусклый.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s664,"Заказала туфли. Очень удобные, ношу каждый день. Рекомендую.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s665,"Қатты ұнады, рақмет! Сатушыға рақмет.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s666,"Бағасына сай, ұнады, но большемерит.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s667,"В целом неплохо, бірақ аяқты қысып тұр.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s668,"Қара тапсырыс бердім, көк келді.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s669,"Покупала пальто дочке. Заказываю уже второй раз, довольна. Рекомендую.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s670,"Жолдасыма алдым. Матасы өте жұқа, ішін көрсетеді. Ұнамады.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s671,"Аяқ киім алдым. Қара тапсырыс бердім, көк келді!",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s672,"38 тапсырдым, 40 келді.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s673,"Заказала кроссовки. Посадка странная, сидит криво!",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s674,"Заказала платье. На первый взгляд нормально, но фактура ткани на фото другая, вживую некрасиво. Пока ношу.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s675,"Брала джинсы мужу. Вид совсем не тот, что ожидала.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s676,"Түсі күңгірт, ұнамады. Кеңес бермеймін.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s677,"Қатты ұнады, рақмет!",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s678,Покупала свитер дочке. Штанины слишком длинные!,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s679,"Брала туфли себе. Пришло быстро, но заклёпки отвалились. Не советую.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s680,"Қызыма жейде алдым. Өте ыңғайлы, күнде киемін!",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s681,Рисунок размытый. Расстроилась.,appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s682,"Түсі әдемі, бірақ етегі тым ұзын! Қайтарамын.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s683,"Посадка странная, сидит криво. Буду возвращать.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s684,"Сапасы жақсы, өлшемі тура келді но размер не тот.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s685,Заказала пиджак. За такую цену просто супер. Ставлю 5.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s686,Жейде алдым. Қызыма қатты ұнады.,satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s687,"Жолдасыма алдым. Матасы өте жұқа, ішін көрсетеді. Қайтарамын.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s688,"Отзыв на футболку. На фото нежный розовый, а пришёл почти красный! Жаль.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s689,Брала пальто мужу. Пуговица оторвалась сразу же!,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s690,Покупала пальто дочке. Вместо платья прислали юбку.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s691,"Капюшон маленький, на голову не налезает! Ставлю 3.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s692,Брала пальто себе. Сидит мешком!,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s693,Жолдасыма алдым. Сыртқы түрі ұнамады! Кеңес бермеймін.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s694,Жолдасыма алдым. Суреттегідей әдемі.,satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s695,"Пришло быстро, но большемерит, взяла свой размер и он висит. Жаль.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s696,"Шалбар алдым. Сырты әдемі, бірақ қара тапсырыс бердім, көк келді!",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s697,Заказала кофту. Молния сломалась на второй день. Не советую.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s698,"Пальто алдым. Қатты ұнады, рақмет.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s699,Заказала платье. Заклёпки отвалились. Расстроилась.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s700,Жіптері шығып тұр!,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s701,"За такую цену просто супер, екінші рет алып отырмын, ризамын.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s702,"Очень удобные, ношу каждый день, суреттегідей әдемі.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s703,"Брала туфли себе. Размер свой, но жмёт в подъёме!",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s704,"Брала платье мужу. Вид красивый, но пух лезет отовсюду!",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s705,Всё соответствует описанию.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s706,"Ткань приятная, но через неделю носки появились дыры. Расстроилась.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s707,"Брала джинсы себе. Вид красивый, но заказывала с длинным рукавом, пришёл с коротким!",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s708,Өрнегі бұлыңғыр.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s709,"Заказывала с длинным рукавом, пришёл с коротким. Буду возвращать.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s710,"Ткань приятная, но фактура ткани на фото другая, вживую некрасиво. Не советую.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s711,"Носим, всё хорошо!",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s712,"Түсі әдемі, бірақ жеңінің өрнегі басқа.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s713,"Цена хорошая, бірақ екі өлшем үлкен келді.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s714,"Жолдасыма алдым. Қатты ұнады, рақмет!",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s715,"Брала кроссовки мужу. Цвет красивый, но размерная сетка не соответствует. Пока ношу.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s716,Екі өлшем үлкен келді. Өкіндім.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s717,"Цвет красивый, но на фото выглядит дороже, в жизни простенько. Пока ношу.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s718,Покупала кофту дочке. Сидит идеально. Спасибо.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s719,"Размер свой, но жмёт в подъёме.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s720,"Покупала кроссовки дочке. Заказала 38, пришли 40.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s721,Жолдасыма алдым. Өрнегі бұлыңғыр.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s722,"Заказала пальто. Размер в размер, всё хорошо. Спасибо.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s723,"Заказала юбку. Ткань приятная, но прислали другой цвет. Буду возвращать.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s724,"Покупала платье дочке. Материал дешёвая синтетика, тело не дышит!",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s725,Рукава слишком длинные! Ставлю 3.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s726,"Цена хорошая, бірақ басқа түс жіберіпті.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s727,"Заказала платье. Посадка странная, сидит криво!",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s728,"Всё отлично, очень довольна, екінші рет алып отырмын, ризамын.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s729,Табаны екі аптада желімнен ажырады.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s730,Пальто алдым. Тігісі бір аптада сөгіліп кетті.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s731,"Модель на фото с капюшоном, пришла без.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s732,"Бағасы жақсы, бірақ ұзын жеңді алдым, қысқа жеңді келіпті! Қайтарамын.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s733,Заказала платье. В плечах узко! Буду возвращать.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s734,Суреттегіден мүлдем басқа көрінеді. Өкіндім.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s735,"Дочке очень понравилось, қызыма қатты ұнады.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s736,"Брала кофту мужу. Вид совсем не тот, что ожидала! Ставлю 3.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s737,Брала кроссовки мужу. Утеплитель сбился в комки. Жаль.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s738,"Покупала куртку дочке. Посадка странная, сидит криво. Жаль.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s739,"Брала пальто мужу. В комплекте нет пояса, хотя на фото он есть.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s740,"Заказала куртку. Цена хорошая, но пуговица оторвалась сразу же. Не советую.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s741,Қызыма қатты ұнады.,satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s742,"Жолдасыма алдым. Бағасы жақсы, бірақ түсі сарғыш болып шықты!",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s743,После стирки растянулась и потеряла форму! Буду возвращать.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s744,"Брала ботинки себе. Обувь узкая, нога не помещается. Ставлю 3.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s745,"Етік алдым. 38 тапсырдым, 40 келді. Қайтарамын.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s746,Утеплитель сбился в комки. Пока ношу.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s747,Жолдасыма алдым. Иығы тар! Кеңес бермеймін.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s748,После стирки растянулась и потеряла форму. Пока ношу.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s749,"Қызыма көйлек алдым. Аяққа тар, кигізе алмадым. Ұнамады.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s750,"Заказала джинсы. Качество хорошее, размер подошёл! Рекомендую.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s751,Сыртқы түрі ұнамады.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s752,"Брала платье мужу. В груди тесно, а в талии свободно. Ставлю 3.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s753,"Вид красивый, бірақ суреттегіден мүлдем басқа көрінеді.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s754,"Заказала туфли. Цвет красивый, но обувь узкая, нога не помещается. Не советую.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s755,"Вид красивый, бірақ бірінші жуғаннан кейін отырып қалды.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s756,"Брала туфли себе. Пришло быстро, но после стирки растянулась и потеряла форму. Пока ношу.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s757,"Тез келді, бірақ етегі тым ұзын. Ұнамады.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s758,Қызыма пальто алдым. Жеңінің өрнегі басқа. Өкіндім.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s759,"Сырты әдемі, бірақ аяқты қысып тұр.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s760,Өрнегі бұлыңғыр!,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s761,"Алыңыздар, өкінбейсіздер. Кеңес беремін.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s762,Заказала свитер. Пришла пара разных размеров.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s763,"Отзыв на пиджак. Размер свой, но жмёт в подъёме. Расстроилась.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s764,"Жолдасыма алдым. Жылы әрі жеңіл, кеңес беремін.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s765,"Сырты әдемі, бірақ бойыма қысқа. Қайтарамын.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s766,"Сырты әдемі, бірақ жеңі ұзын екен! Қайтарамын.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s767,"Суретте әдемі, шын мәнінде онша емес.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s768,"Цвет красивый, бірақ түсі сарғыш болып шықты.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s769,"Қызыма жейде алдым. Сапасы жақсы, өлшемі тура келді! Кеңес беремін.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s770,"Сапасы жақсы, өлшемі тура келді. Кеңес беремін.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s771,"Вид красивый, бірақ өрнегі бұлыңғыр.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s772,"Цвет красивый, но фасон другой, не тот, что на странице товара. Буду возвращать.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s773,Мүлдем басқа үлгі келді. Өкіндім.,wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s774,Подошва отклеилась через пару недель!,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s775,"Пришло быстро, но не хватает пуговиц в комплекте. Буду возвращать.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s776,"Качество хорошее, размер подошёл, сапасы жақсы, өлшемі тура келді.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s777,"На первый взгляд нормально, но нитки торчат по всем швам!",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s778,Бәрі сипаттамаға сай келді но швы кривые.,quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s779,"Вид красивый, бірақ аяққа тар, кигізе алмадым.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s780,"Ткань приятная, бірақ белі кең, кеудесі тар.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s781,"Брала юбку мужу. Ткань приятная, но в жизни не такой красивый, как на фото. Жаль.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s782,"Сырты әдемі, бірақ бірінші жуғаннан кейін отырып қалды.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s783,"Брала туфли мужу. Пришло быстро, но сидит мешком! Ставлю 3.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s784,"Брала пиджак мужу. Фасон некрасивый, смотрится мешковато.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s785,"Пришло быстро, бірақ бір айда тесіліп қалды.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s786,Түсі сарғыш болып шықты.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s787,"Вид красивый, но пришла совсем другая модель!",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s788,"Качество ужасное, деньги на ветер! Жаль.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s789,Жеңі ұзын екен!,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s790,"Сапасы өте нашар, ақшаға тұрмайды. Қайтарамын.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s791,"На первый взгляд нормально, бірақ жеңінде тесік бар.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s792,"Қызыма жейде алдым. Бағасы жақсы, бірақ үлкендеу болды.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s793,Жейде алдым. Түсі сарғыш болып шықты. Өкіндім.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s794,"Ткань приятная, но сильно маломерит, брала свой размер!",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s795,Бәрі сипаттамаға сай келді но на фото лучше.,appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s796,Қызыма көйлек алдым. Бәрі сипаттамаға сай келді.,satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s797,"Ткань приятная к телу, сатушыға рақмет, бәрі жақсы.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s798,"Всё отлично, очень довольна! Спасибо продавцу.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s799,Покупала платье дочке. Вживую смотрится по-колхозному.,appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s800,Бір айда тесіліп қалды.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s801,Заказала куртку. Рукава слишком длинные!,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s802,"Отзыв на пальто. Цвет красивый, но посадка странная, сидит криво! Жаль.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s803,"Жылы әрі жеңіл, кеңес беремін, но размер не подошёл.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s804,"Заказала джинсы. В целом неплохо, но узор на рукавах отличается от узора на спинке.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s805,"Дочке очень понравилось, өте ыңғайлы, күнде киемін.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s806,Подошва отклеилась через пару недель. Буду возвращать.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s807,Қызыма көйлек алдым. Бойыма қысқа.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s808,Брала юбку себе. Размерная сетка не соответствует. Расстроилась.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s809,"Түсі әдемі, бірақ иығы тар!",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s810,"Заказала пальто. Цвет красивый, но пришла пара разных размеров. Буду возвращать.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s811,"Брала ботинки мужу. Размер в размер, всё хорошо. Ставлю 5.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s812,Заказала куртку. Всё соответствует описанию! Спасибо.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s813,Всё соответствует описанию. Спасибо.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s814,"Белі кең, кеудесі тар! Қайтарамын.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s815,Бәрі сипаттамаға сай келді. А так рекомендую.,satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s816,"Заказала пиджак. Качество хорошее, размер подошёл. Рекомендую.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s817,"Тез келді, бірақ суреттегіден мүлдем басқа көрінеді. Ұнамады.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s818,"Етік алдым. Сырты әдемі, бірақ 38 тапсырдым, 40 келді! Кеңес бермеймін.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s819,"Цена хорошая, бірақ сыдырмасы екінші күні сынды.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s820,Заказала джинсы. Сидит мешком. Ставлю 3.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s821,Покупала футболку дочке. За такую цену просто супер! Ставлю 5.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s822,"Вид красивый, но на фото нежный розовый, а пришёл почти красный! Жаль.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s823,"В целом неплохо, но штанины слишком длинные. Пока ношу.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s824,Сыдырмасы екінші күні сынды!,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s825,Қызыма пальто алдым. Түсі суреттегідей емес. Өкіндім.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s826,"Заказываю уже второй раз, довольна, сапасы жақсы, өлшемі тура келді.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s827,"Пришло быстро, но размер не тот, что в заказе! Не советую.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s828,"Цена хорошая, но пришла совсем другая модель! Жаль.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s829,"Брала платье себе. На первый взгляд нормально, но в посылке оказалась чужая вещь! Пока ношу.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s830,Тігісі бір аптада сөгіліп кетті.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s831,"Түсі әдемі, бірақ мүлдем жылытпайды. Қайтарамын.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s832,"Покупала туфли дочке. Смотрится как пижама, а не платье. Пока ношу.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s833,"Вид красивый, бірақ жылтырауы көп, әдемі емес.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s834,"Покупала юбку дочке. Цвет красивый, качество отличное.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s835,"Цена хорошая, но заказывала чёрный, пришёл синий.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s836,"Цвет красивый, но размер в размер не сел, пришлось вернуть! Не советую.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s837,"Шалбар алдым. Жылы әрі жеңіл, кеңес беремін. Рақмет.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s838,"Ткань приятная, бірақ суреттегіден мүлдем басқа көрінеді.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s839,"Брала юбку себе. Смотрится как пижама, а не платье.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s840,"Вид красивый, бірақ жеңінде тесік бар.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s841,"Отзыв на кофту. Размер в размер, всё хорошо.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s842,"Брала пиджак себе. Цвет красивый, но на фото выглядит дороже, в жизни простенько. Буду возвращать.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s843,Отзыв на ботинки. В бёдрах тесно! Буду возвращать.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s844,Өрнегі бұлыңғыр. Ұнамады.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s845,"Етік алдым. Сапасы өте нашар, ақшаға тұрмайды. Өкіндім.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s846,"На фото нежный розовый, а пришёл почти красный.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s847,"Вообще не греет, хотя заявлена как зимняя. Расстроилась.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s848,"Тёплая и лёгкая, рекомендую, түсі әдемі, сапасы керемет.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s849,"За такую цену просто супер, өте ыңғайлы, күнде киемін.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s850,Киген кезде әдемі көрінбейді.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s851,"Цена хорошая, бірақ 38 тапсырдым, 40 келді.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s852,"Вид красивый, бірақ аяқты қысып тұр.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s853,"Ткань приятная, бірақ сапасы өте нашар, ақшаға тұрмайды.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s854,"Брала пиджак себе. Вид красивый, но оттенок другой, слишком жёлтый!",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s855,"Суреттегідей әдемі, но размер не тот.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s856,Өлшемі кішкентай болып шықты! Кеңес бермеймін.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s857,Брала юбку мужу. Рисунок размытый! Пока ношу.,appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s858,"Ткань приятная, бірақ түсі күңгірт, ұнамады.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s859,"Сапасы жақсы, өлшемі тура келді но нитки торчат.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s860,"Брала свитер мужу. Пришло быстро, но молния сломалась на второй день. Буду возвращать.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s861,"Покупала куртку дочке. Мужу подошло, спасибо продавцу.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s862,"Покупала куртку дочке. Вид красивый, но дырка на рукаве. Расстроилась.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s863,Отзыв на свитер. Краска на коже облезла! Пока ношу.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s864,"В целом неплохо, бірақ түсі суреттегідей емес.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s865,"Брала куртку себе. В целом неплохо, но не хватает пуговиц в комплекте. Расстроилась.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s866,Брала ботинки себе. В бёдрах тесно! Расстроилась.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s867,"Ұзын жеңді алдым, қысқа жеңді келіпті. Қайтарамын.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s868,"Заказала куртку. Вид красивый, но на фото выглядит дороже, в жизни простенько! Не советую.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s869,Отзыв на пиджак. Ткань приятная к телу! Спасибо продавцу.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s870,"Покупала туфли дочке. Пришло быстро, но в жизни не такой красивый, как на фото.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s871,"В целом неплохо, но большемерит, взяла свой размер и он висит!",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s872,"Алғашында ұнады, бірақ жіптері шығып тұр.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s873,Жеңінің өрнегі басқа.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s874,Ткань приятная к телу! Рекомендую.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s875,"Брала джинсы себе. В целом неплохо, но на фото выглядит дороже, в жизни простенько. Ставлю 3.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s876,"Отзыв на джинсы. Фактура ткани на фото другая, вживую некрасиво. Пока ношу.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s877,"Заказала кроссовки. Ткань приятная, но в комплекте нет пояса, хотя на фото он есть!",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s878,"Аяқ киім алдым. Қатты ұнады, рақмет.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s879,"Брала пиджак мужу. Ткань приятная, но принт бледный, на картинке был ярче. Расстроилась.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s880,"Пришло быстро, бірақ мүлдем басқа үлгі келді.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s881,"Покупала юбку дочке. Цвет красивый, но выглядит дёшево, блестит! Ставлю 3.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s882,"Брала юбку мужу. Размер в размер, всё хорошо!",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s883,"Түсі әдемі, сапасы керемет. Сатушыға рақмет.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s884,"Мужу подошло, спасибо продавцу, бағасына сай, ұнады.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s885,"Суретте әдемі, шын мәнінде онша емес. Ұнамады.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s886,"Тігістері қисық, ұқыпсыз тігілген! Қайтарамын.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s887,"Покупала ботинки дочке. Цвет красивый, качество отличное! Спасибо.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s888,Екі өлшем үлкен келді.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s889,"Тез келді, бірақ сапасы өте нашар, ақшаға тұрмайды.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s890,"Брала кроссовки себе. Цена хорошая, но обувь узкая, нога не помещается! Расстроилась.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s891,"Брала футболку себе. В целом неплохо, но узор на рукавах отличается от узора на спинке.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s892,"В целом неплохо, бірақ өлшемі кішкентай болып шықты.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s893,"Принт бледный, на картинке был ярче.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s894,"Отзыв на пиджак. Цена хорошая, но размер не тот, что в заказе. Жаль.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s895,"В целом неплохо, бірақ үлкендеу болды.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s896,"Брала юбку себе. Фасон некрасивый, смотрится мешковато!",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s897,"Покупала джинсы дочке. Цена хорошая, но не хватает пуговиц в комплекте. Расстроилась.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s898,"Покупала футболку дочке. Размер в размер, всё хорошо.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s899,"Цена хорошая, бірақ түсі сарғыш болып шықты.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s900,"Жолдасыма алдым. Тез келді, бірақ етегі тым ұзын. Ұнамады.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s901,"Брала куртку мужу. Посадка странная, сидит криво! Ставлю 3.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s902,Брала футболку себе. Заклёпки отвалились. Ставлю 3.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s903,"Брала ботинки мужу. Фасон другой, не тот, что на странице товара! Расстроилась.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s904,Басқа тауар келді.,wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s905,"Пришло быстро, бірақ матасы өте жұқа, ішін көрсетеді.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s906,"Қызыма көйлек алдым. Түсі әдемі, сапасы керемет.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s907,"Вид красивый, бірақ басқа тауар келді.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s908,"Отзыв на кофту. Цена хорошая, но узор на рукавах отличается от узора на спинке.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s909,"В целом неплохо, бірақ иығы тар.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s910,"На первый взгляд нормально, бірақ аяқты қысып тұр.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s911,"Цвет красивый, но цвет совсем не как на фото, тусклый. Буду возвращать.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s912,"Бағасына сай, ұнады. Сатушыға рақмет.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s913,"В целом неплохо, но цвет совсем не как на фото, тусклый. Жаль.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s914,"Брала куртку себе. Цвет красивый, но на фото выглядит дороже, в жизни простенько. Расстроилась.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s915,"Брала юбку себе. Пришло быстро, но вид совсем не тот, что ожидала! Ставлю 3.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s916,"Пришло быстро, но пришла пара разных размеров.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s917,"Цена хорошая, но вживую смотрится по-колхозному.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s918,"Екінші рет алып отырмын, ризамын! Сатушыға рақмет.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s919,"Заказала ботинки. Ткань приятная, но прислали другой цвет. Буду возвращать.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s920,"В целом неплохо, бірақ түсі күңгірт, ұнамады.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s921,"Заказала кофту. Цвет красивый, качество отличное! Рекомендую.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s922,Пальто алдым. Суреттегідей әдемі.,satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s923,"Лучшая покупка за этот год, суреттегідей әдемі.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s924,Екі аяқ киімнің өлшемі әртүрлі келді. Ұнамады.,wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s925,"Брала кроссовки мужу. Выглядит дёшево, блестит! Жаль.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s926,"Заказала свитер. Капюшон маленький, на голову не налезает! Ставлю 3.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s927,Заклёпки отвалились. Буду возвращать.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s928,"На первый взгляд нормально, бірақ иығы тар.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s929,"Ткань приятная, бірақ қысқалау екен.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s930,"Брала туфли себе. Цена хорошая, но вообще не греет, хотя заявлена как зимняя. Пока ношу.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s931,Суреттегідей әдемі. А так всё супер.,satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s932,"Покупала юбку дочке. Заказывала с длинным рукавом, пришёл с коротким. Не советую.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s933,Жеңінің өрнегі басқа! Кеңес бермеймін.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s934,"Етік алдым. Сырты әдемі, бірақ өрнегі бұлыңғыр! Қайтарамын.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s935,Қызыма жейде алдым. Бірінші жуғаннан кейін отырып қалды.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s936,"Брала кофту мужу. Ткань приятная, но принт бледный, на картинке был ярче. Не советую.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s937,"Заказала кофту. Сильный химический запах, не выветривается. Жаль.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s938,"Заказала кроссовки. Пришло быстро, но штанины слишком длинные. Не советую.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s939,Каблук шатается. Не советую.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s940,"Заказала свитер. Заказывала размер M, пришёл XL. Ставлю 3.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s941,"Отзыв на пальто. Заказывала чёрный, пришёл синий!",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s942,"Қызыма аяқ киім алдым. Бағасы жақсы, бірақ мүлдем жылытпайды.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s943,"Брала куртку себе. В комплекте нет пояса, хотя на фото он есть.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s944,Өлшемі кішкентай болып шықты! Ұнамады.,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s945,"Жолдасыма алдым. Бағасы жақсы, бірақ аяқты қысып тұр! Қайтарамын.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s946,"Ткань колючая, носить невозможно. Не советую.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s947,"Отзыв на платье. Фасон некрасивый, смотрится мешковато.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s948,"Брала юбку мужу. Цвет красивый, но выглядит дёшево, блестит.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s949,"Отзыв на юбку. В целом неплохо, но пух лезет отовсюду! Пока ношу.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s950,После первой стирки села и вся в катышках.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s951,"Дочке очень понравилось, түсі әдемі, сапасы керемет.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s952,"Түсі әдемі, бірақ сыдырмасы екінші күні сынды!",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s953,"В целом неплохо, но рисунок размытый!",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s954,"Брала куртку мужу. Размер не тот, что в заказе. Буду возвращать.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s955,"Брала футболку себе. Размер не тот, что в заказе! Ставлю 3.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s956,"Цвет грязноватый, не понравился! Ставлю 3.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s957,Брала джинсы себе. В бёдрах тесно. Буду возвращать.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s958,"Жүні шығып, бәрін былғап жатыр! Ұнамады.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s959,"Сырты әдемі, бірақ сыртқы түрі ұнамады. Қайтарамын.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s960,"Сатушыға рақмет, бәрі жақсы. Рақмет.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s961,"Жылы әрі жеңіл, кеңес беремін, но большемерит.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s962,"На первый взгляд нормально, но фасон другой, не тот, что на странице товара.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s963,"Вид красивый, бірақ бойыма қысқа.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s964,"Бағасы жақсы, бірақ қара тапсырыс бердім, көк келді. Ұнамады.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s965,"Заказала куртку. Пришло быстро, но после первой стирки села и вся в катышках. Не советую.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s966,Брала пальто себе. Размерная сетка не соответствует.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s967,"Мужу подошло, спасибо продавцу, өте ыңғайлы, күнде киемін.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s968,"Сапасы жақсы, өлшемі тура келді, но размер не тот.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s969,"Сапасы жақсы, өлшемі тура келді но маломерит.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s970,"Покупала свитер дочке. Сильный химический запах, не выветривается. Пока ношу.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s971,"Бағасы жақсы, бірақ жылтырауы көп, әдемі емес. Өкіндім.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s972,Отзыв на ботинки. Через неделю носки появились дыры.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s973,"Брала юбку себе. Всё отлично, очень довольна!",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s974,"Покупала ботинки дочке. Смотрится как пижама, а не платье! Не советую.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s975,Қызыма жейде алдым. Басқа тауар келді. Кеңес бермеймін.,wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s976,Брала юбку мужу. Утеплитель сбился в комки.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s977,"Пришло быстро, бірақ түймесі бірден үзіліп түсті.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s978,"Отзыв на кроссовки. Клей виден на швах, сделано небрежно. Ставлю 3.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s979,"Покупала джинсы дочке. Пришло быстро, но заклёпки отвалились! Буду возвращать.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s980,"Брала куртку себе. Принт бледный, на картинке был ярче. Жаль.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s981,"Цвет красивый, бірақ мүлдем жылытпайды.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s982,Дочке очень понравилось!,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s983,"Отзыв на джинсы. Вид красивый, но ткань очень тонкая, просвечивает. Жаль.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s984,Жолдасыма алдым. Сыртқы түрі ұнамады. Кеңес бермеймін.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s985,Жолдасыма алдым. Басқа тауар келді! Өкіндім.,wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s986,"Брала кроссовки мужу. Ткань очень тонкая, просвечивает. Жаль.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s987,Қызыма қатты ұнады! Кеңес беремін.,satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s988,"Брала туфли мужу. Спасибо, всё понравилось.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s989,Басқа тауар келді. Кеңес бермеймін.,wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s990,Пришла совсем другая модель! Буду возвращать.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s991,"Вид красивый, бірақ жеңінің өрнегі басқа.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s992,"Брала свитер мужу. Тёплая и лёгкая, рекомендую. Спасибо продавцу.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s993,"На первый взгляд нормально, бірақ суреттегіден мүлдем басқа көрінеді.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s994,Өлшемі кішкентай болып шықты!,size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s995,"Отзыв на пиджак. Заказала 38, пришли 40! Пока ношу.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s996,"Белі кең, кеудесі тар!",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s997,"Покупала пальто дочке. Ткань приятная, но сильный химический запах, не выветривается! Пока ношу.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s998,"Сырты әдемі, бірақ түсі күңгірт, ұнамады.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s999,"Ткань приятная, но большемерит, взяла свой размер и он висит.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1000,"Ткань приятная, бірақ ұзын жеңді алдым, қысқа жеңді келіпті.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1001,"Заказала кофту. Фасон другой, не тот, что на странице товара. Буду возвращать.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1002,"Мужу подошло, спасибо продавцу, жылы әрі жеңіл, кеңес беремін.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1003,"В целом неплохо, но смотрится как пижама, а не платье.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1004,"На первый взгляд нормально, бірақ жүні шығып, бәрін былғап жатыр.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1005,"На первый взгляд нормально, бірақ етегі тым ұзын.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1006,"Покупала свитер дочке. В целом неплохо, но в груди тесно, а в талии свободно. Расстроилась.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1007,Покупала туфли дочке. Рисунок размытый. Жаль.,appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1008,"Қара тапсырыс бердім, көк келді!",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s1009,"Брала туфли мужу. Обувь узкая, нога не помещается. Пока ношу.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1010,"Брала пальто мужу. Цвет красивый, качество отличное.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1011,Табаны екі аптада желімнен ажырады! Кеңес бермеймін.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s1012,"Цена хорошая, бірақ жеңі ұзын екен.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1013,Покупала джинсы дочке. Прислали другой артикул.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1014,"Брала футболку мужу. Размер в размер не сел, пришлось вернуть.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1015,"Отзыв на кроссовки. Качество ужасное, деньги на ветер. Жаль.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1016,"Покупала кроссовки дочке. Талия завышена, сидит неудобно. Жаль.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1017,"Отзыв на футболку. Цвет красивый, но сильный химический запах, не выветривается! Буду возвращать.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1018,"Отзыв на пиджак. Тёплая и лёгкая, рекомендую. Ставлю 5.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1019,"Цвет красивый, но стелька съехала и натирает. Пока ношу.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1020,Брала платье себе. Прислали другой артикул. Буду возвращать.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1021,"Пришло быстро, бірақ бойыма қысқа.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1022,"Бағасына сай, ұнады но качество ужас.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1023,"Отзыв на юбку. Фасон другой, не тот, что на странице товара. Буду возвращать.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1024,"Алғашында ұнады, бірақ жеңі ұзын екен!",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s1025,"Отзыв на кроссовки. Вид красивый, но в груди тесно, а в талии свободно!",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1026,"В целом неплохо, бірақ жүні шығып, бәрін былғап жатыр.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1027,"Брала платье мужу. Пришло быстро, но сидит мешком! Расстроилась.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1028,"Заказала футболку. На первый взгляд нормально, но принт бледный, на картинке был ярче! Пока ношу.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1029,"Брала платье мужу. Цена хорошая, но пуговица оторвалась сразу же.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1030,"Аяқ киім алдым. Алғашында ұнады, бірақ арзан көрінеді. Қайтарамын.",appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s1031,"Ткань приятная, но в плечах узко! Не советую.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1032,"Қара тапсырыс бердім, көк келді! Қайтарамын.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s1033,"Покупала куртку дочке. Цвет красивый, качество отличное. Рекомендую.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1034,Суреттегідей әдемі но качество ужас.,quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1035,"Брала пиджак мужу. Цена хорошая, но рукава слишком длинные! Жаль.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1036,"Вид красивый, но пришла пара разных размеров! Буду возвращать.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1037,"На фото выглядит дороже, в жизни простенько. Ставлю 3.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1038,"Заказала платье. Модель на фото с капюшоном, пришла без!",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1039,"На первый взгляд нормально, бірақ жылтырауы көп, әдемі емес.",appearance,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1040,"Өте ыңғайлы, күнде киемін, но качество ужас.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1041,Заказала платье. Кожзам потрескался через месяц.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1042,"Жолдасыма алдым. Суреттегі белбеуі жоқ, салынбапты!",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s1043,"Капюшон маленький, на голову не налезает.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1044,"Бәрі сипаттамаға сай келді, но большемерит.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1045,"Қызыма пальто алдым. Ұзын жеңді алдым, қысқа жеңді келіпті!",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s1046,"Өте ыңғайлы, күнде киемін, но швы кривые.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1047,"Отзыв на кофту. Вид красивый, но вместо платья прислали юбку. Пока ношу.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1048,"Жолдасыма алдым. Қатты ұнады, рақмет! Кеңес беремін.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s1049,Жуғанда бояуы шығып кетті. Кеңес бермеймін.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s1050,"Алыңыздар, өкінбейсіздер! Сатушыға рақмет.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s1051,"Брала пальто себе. Вид красивый, но смотрится как пижама, а не платье. Пока ношу.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1052,"Фасон другой, не тот, что на странице товара. Буду возвращать.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1053,Рисунок размытый!,appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1054,"Отзыв на туфли. Пришло быстро, но пришла совсем другая модель! Буду возвращать.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1055,"Тез келді, бірақ суреттегі белбеуі жоқ, салынбапты!",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s1056,Көйлек алдым. Бірінші жуғаннан кейін отырып қалды. Ұнамады.,quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s1057,"На первый взгляд нормально, бірақ мүлдем басқа үлгі келді.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1058,Заказала кофту. Рисунок размытый. Расстроилась.,appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1059,"Сырты әдемі, бірақ суреттегі белбеуі жоқ, салынбапты. Ұнамады.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s1060,"Өте ыңғайлы, күнде киемін, но маломерит.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1061,"Жылы әрі жеңіл, кеңес беремін но размер не тот.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1062,"Ткань приятная, бірақ матасы өте жұқа, ішін көрсетеді.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1063,Заказала юбку. На мой рост коротковат! Расстроилась.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1064,Покупала футболку дочке. На мой рост коротковат!,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1065,"Цена хорошая, бірақ былғарысы жарылып кетті.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1066,Не хватает пуговиц в комплекте. Ставлю 3.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1067,Отзыв на кофту. Не хватает пуговиц в комплекте. Ставлю 3.,wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1068,"Ткань приятная, бірақ жүні шығып, бәрін былғап жатыр.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1069,"Заказала юбку. Размер в размер, всё хорошо.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1070,Заказала футболку. За такую цену просто супер.,satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1071,"Сапасы жақсы, өлшемі тура келді, но качество ужас.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1072,"Алғашында ұнады, бірақ белі кең, кеудесі тар.",size_fit,kk,"synthetic (Claude, phrase templates)",,1,generated
+s1073,"Қызыма аяқ киім алдым. Қара тапсырыс бердім, көк келді. Өкіндім.",wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s1074,"Брала ботинки мужу. Посадка странная, сидит криво.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1075,"На первый взгляд нормально, бірақ суреттегі белбеуі жоқ, салынбапты.",wrong_item,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1076,"Жүні шығып, бәрін былғап жатыр.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s1077,"Отзыв на ботинки. Спасибо, всё понравилось!",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1078,Жейде алдым. Басқа тауар келді.,wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s1079,Брала кофту мужу. Резинка лопнула! Ставлю 3.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1080,"Жылы әрі жеңіл, кеңес беремін. А так рекомендую.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1081,Жолдасыма алдым. Қызыма қатты ұнады!,satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s1082,Жолдасыма алдым. Екі аяқ киімнің өлшемі әртүрлі келді. Кеңес бермеймін.,wrong_item,kk,"synthetic (Claude, phrase templates)",,1,generated
+s1083,"На фото нежный розовый, а пришёл почти красный!",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1084,"Брала джинсы себе. Фактура ткани на фото другая, вживую некрасиво!",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1085,"Брала пиджак мужу. Очень удобные, ношу каждый день.",satisfied,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1086,"Брала куртку мужу. Строчка кривая, нитки висят. Жаль.",quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1087,"Заказала ботинки. Цвет совсем не как на фото, тусклый. Буду возвращать.",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1088,"Очень удобные, ношу каждый день, қызыма қатты ұнады.",satisfied,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1089,"Көйлек алдым. Бағасына сай, ұнады! Сатушыға рақмет.",satisfied,kk,"synthetic (Claude, phrase templates)",,1,generated
+s1090,Брала юбку мужу. Штанины слишком длинные! Буду возвращать.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1091,Заказала платье. Краска на коже облезла. Расстроилась.,quality,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1092,"Жолдасыма алдым. Сырты әдемі, бірақ сапасы өте нашар, ақшаға тұрмайды! Кеңес бермеймін.",quality,kk,"synthetic (Claude, phrase templates)",,1,generated
+s1093,Шалбар алдым. Өрнегі бұлыңғыр. Ұнамады.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s1094,Қызыма шалбар алдым. Өрнегі бұлыңғыр. Қайтарамын.,appearance,kk,"synthetic (Claude, phrase templates)",,1,generated
+s1095,"В целом неплохо, но большемерит, взяла свой размер и он висит! Не советую.",size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1096,"Заказала туфли. На первый взгляд нормально, но вместо платья прислали юбку.",wrong_item,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1097,"Ткань приятная, бірақ иісі қатты, кетпей жатыр.",quality,mixed,"synthetic (Claude, phrase templates)",,1,generated
+s1098,Размерная сетка не соответствует.,size_fit,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1099,"Заказала кроссовки. Фасон некрасивый, смотрится мешковато!",appearance,ru,"synthetic (Claude, phrase templates)",,1,generated
+s1100,"Қызыма қатты ұнады, но большемерит.",size_fit,mixed,"synthetic (Claude, phrase templates)",,1,generated

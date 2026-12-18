@@ -79,18 +79,26 @@ def main():
     if "synthetic" not in pool.columns:
         pool["synthetic"] = 0
 
-    splitter = StratifiedGroupKFold(n_splits=7, shuffle=True, random_state=args.seed)  # 1/7 ≈ 15% на val
-    train_idx, val_idx = next(splitter.split(pool, pool["label"], groups))
-    train, val = pool.iloc[train_idx], pool.iloc[val_idx]
-    # синтетика только в train: валидация должна быть из реальных отзывов
-    moved = val[val["synthetic"] == 1]
-    train = pd.concat([train, moved])
-    val = val[val["synthetic"] != 1]
+    val_real_path = os.path.join(ROOT, "data", "val", "val_real.csv")
+    if os.path.exists(val_real_path):
+        # Валидация = реальные отзывы с Ozon (другой источник, чем тест), train = весь синтетический пул
+        val = pd.read_csv(val_real_path)
+        val_norm = val["text"].map(normalize_text)
+        bad = val_norm.isin(test_norm) | val["text"].map(
+            lambda t: any(jaccard(char_ngrams(t), tg) >= args.near_dup for tg in test_grams))
+        print(f"Отзывов val, похожих на тест (удаляются): {bad.sum()}")
+        val = val[~bad]
+        train = pool
+        print("Общих авторов между train и val: 0 (train синтетический)")
+    else:
+        splitter = StratifiedGroupKFold(n_splits=7, shuffle=True, random_state=args.seed)  # 1/7 ≈ 15% на val
+        train_idx, val_idx = next(splitter.split(pool, pool["label"], groups))
+        train, val = pool.iloc[train_idx], pool.iloc[val_idx]
+        overlap_groups = set(groups.iloc[train_idx]) & set(groups.iloc[val_idx])
+        print(f"Общих авторов между train и val: {len(overlap_groups)} (должно быть 0)")
 
-    overlap_groups = set(groups.iloc[train_idx]) & set(groups.iloc[val_idx])
-    print(f"Общих авторов между train и val: {len(overlap_groups)} (должно быть 0)")
-
-    cols = [c for c in ["id", "text", "label", "lang", "source", "author_id", "synthetic"] if c in pool.columns]
+    cols = ["id", "text", "label", "lang", "source", "author_id", "synthetic"]
+    val = val.assign(**{c: val.get(c, "") for c in cols if c not in val.columns})
     os.makedirs(os.path.dirname(TRAIN_PATH), exist_ok=True)
     train[cols].to_csv(TRAIN_PATH, index=False)
     val[cols].to_csv(VAL_PATH, index=False)

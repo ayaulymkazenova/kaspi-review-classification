@@ -21,6 +21,8 @@ TRAIN_PATH = os.path.join(ROOT, "data", "splits", "train.csv")
 VAL_PATH = os.path.join(ROOT, "data", "splits", "val.csv")
 RESULTS = os.path.join(ROOT, "results")
 LOG_PATH = os.path.join(RESULTS, "experiment_log.csv")
+for _sub in ["history", "predictions", "plots"]:          # папки для результатов создаются сами
+    os.makedirs(os.path.join(RESULTS, _sub), exist_ok=True)
 
 KAZAKH_LETTERS = set("әғқңөұүһіӘҒҚҢӨҰҮҺІ")
 
