@@ -1,0 +1,7 @@
+# Перезапишите точными версиями из Colab (ячейка 6 в ноутбуке)
+torch
+transformers
+scikit-learn
+pandas
+numpy
+matplotlib
