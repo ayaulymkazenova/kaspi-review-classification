@@ -92,7 +92,7 @@ with `python src/evaluate.py <file>`. Full run history: `results/experiment_log.
 
 Regenerate the training pool: `python tools/generate_synthetic.py --n 1100 --seed 0 --out data/train/train_pool.csv`.
 
-Hardware: Google Colab, GPU NAME. Python VERSION. Libraries: `requirements.txt`.
+Hardware: Hardware: Google Colab, Tesla T4 GPU. Python 3.13.18. Libraries: `requirements.txt`.
 
 ```bash
 pip install -r requirements.txt
