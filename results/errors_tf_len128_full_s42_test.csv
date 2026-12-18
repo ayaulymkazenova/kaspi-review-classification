@@ -1,44 +1,44 @@
 id,text,label,lang,pred,confidence,cause
-t1,"Шло очень долго, качество так себе, очень тонкое, фасон не как на фото.",quality,ru,appearance,0.832,
-t3,"Платье очень плохого качества, если честно, просвечивает и явно не как на фото.",quality,ru,appearance,0.487,
-t7,"Шынымен, суреттегідей емес, өте қысқа, материалы суық, ұнамады.",quality,kk,appearance,0.9224,
-t9,"Милое, легонькое платье, размер.",satisfied,ru,size_fit,0.6895,
-t11,Просто вау.,satisfied,ru,size_fit,0.72,
-t12,"Вещь очень неприхотлива в быту. Ухаживать за ней легко, что значительно экономит время.",satisfied,ru,quality,0.4471,
-t13,"Размер маломерки, но платье очень классное, за свою цену.",size_fit,ru,satisfied,0.6849,
-t17,Продают некачественные товары.,quality,ru,wrong_item,0.4669,
-t25,"Үлкен рақмет Каспидің, сотрудниктеріне. Мың, алғыс. Еңбектері жемісті болсын. Уақытынан ерте келді. Размер точно. Әдемі аяқта күшті көрінеді. Алсаңыздар өкінбейсіздер.",satisfied,mixed,appearance,0.9619,
-t26,"размер в размер, күшті.",satisfied,mixed,size_fit,0.9734,
-t28,"Өлшемі тура келді, түрі де әдемі, удобно жүргенге.",satisfied,mixed,wrong_item,0.7942,
-t30,"Ұнады, но аяқтан салбырап түсе береді.",size_fit,mixed,quality,0.9389,
-t33,"Заказала 46 размер, капюшона нет и куртка тонкая, карманы бы побольше были, а так подошла в размер.",wrong_item,ru,size_fit,0.9278,
-t37,"Ұнады, уақытында келді товарым. Алуға тұрарлықтай пиджак.",satisfied,mixed,size_fit,0.8823,
-t43,"Куртка в основном хорошая, но есть один нюанс, капюшон слишком маленький, шею прям сжимает.",size_fit,ru,quality,0.8768,
-t46,"Отправили не ту куртку, что на фото. Думала, не критично, но куртка, которую получила, вообще не держит тепло.",wrong_item,ru,quality,0.3576,
-t48,"Үлкен размер келді, куртка жұқа, қалың, емес.",quality,mixed,size_fit,0.7236,
-t49,Куртка жұқа и үлкен.,quality,mixed,size_fit,0.9662,
-t55,"Өте керемет пуховик, сапасы жоғары. Сатушы хабарласып, қажетті размерді жіберді. Бәрі келіп кетті. Рақмет. Ойланып жүрген адамдарға айтарым, еш өкінбейсіздер, алыңыздар!",satisfied,mixed,wrong_item,0.8876,
-t56,"Отличный товар, но мне мало! Выбрала другой размер.",size_fit,ru,wrong_item,0.6114,
-t57,"Куртка внешне неплохая, но её невозможно носить, перья лезут и изнутри, и снаружи, колются, вся одежда в перьях. Надеялись, что это временно, пока она новая, но с каждой ноской перьев все больше. Очень жаль.",quality,ru,size_fit,0.6241,
-t58,"Куртка хорошая, но вся одежда в перьях!",quality,ru,size_fit,0.8066,
-t60,"Неплохая, маломерит минус один размер, мне живот впритык, идеально было бы 56, но времени менять нет. Пошита визуально хорошо, много карманов в стиле европейских брендов, тонкая, по ощущениям до 5-10 мороза край, она больше демисезонная и на осень - еврозмму, в общем доволен.",size_fit,ru,wrong_item,0.4052,
-t62,"Не очень и размер не подходит хоть и 41 купила, но качество по цене пойдет.",size_fit,ru,quality,0.9176,
-t64,"Размер маломерит, но хороший, как на фото.",size_fit,ru,appearance,0.9553,
-t65,"Товар соответствует описанию, размер подошел. В некоторых местах торчат нитки. В принципе соответствует цене.",satisfied,ru,quality,0.9835,
-t70,"Өте жақсы, сапасы ұнады, но сәл тарлау.",size_fit,mixed,quality,0.9764,
-t71,"За такую цену очень красивый и качественный пиджак. Размер маломерка: 48 размер заказала 54, как раз.",satisfied,ru,wrong_item,0.9566,
-t74,Фасоны фотодағыдай матасы қатты ұнамады арзан көрінеді әрі жұқа.,quality,kk,appearance,0.9835,
-t83,Қателесіп кеткенмін. Маған ұнады. Үлкен кісіге жазға жақсы. Тойда бата бергенге керемет. Дәл уақытында келді. Каспийге үлкен рақмет.,satisfied,kk,quality,0.8748,
-t84,"Өлшемі келмейді, 56 тапсырғанмын.",size_fit,kk,wrong_item,0.9805,
-t86,"Товар отличается от прилагаемого фото. Присутствует пояс с перелинкой. На фото рукава более свободные, с зубчатыми краями. То, что прислали, рукава заужены. Разочарована таким халатным отношением продавца.",wrong_item,ru,appearance,0.7613,
-t87,"Заказала 44 р. Пришел 50. Возврат оформлять не стала, подарила маме. Качество неплохое.",wrong_item,ru,quality,0.7737,
-t90,"Цвет вообще не соответствует фотке. Очень большой, хотя заказала я 40-й размер.",size_fit,ru,wrong_item,0.9333,
-t91,"42 бергем, үлкен боп калды.",size_fit,kk,quality,0.9732,
-t93,"Сұр бергем, қара келіп тұр.",wrong_item,kk,size_fit,0.5532,
-t97,"Суреттегіден басқа материалы, түймелері де, түсі де, тігістері де ұқсамайды, алуға кеңес бермеймін.",appearance,kk,quality,0.9473,
-t99,"Кофту заказывала дочке. Качество нормально, но узоры разные. Когда кофта растегнута сразу заметно: ткань на рукаве и вдоль пуговицы отличаются. Я считаю это не красиво.",appearance,ru,quality,0.9853,
-t102,"Отлично смотрится, доставили быстро.",satisfied,ru,quality,0.9372,
-t103,Качество не такое как на фото.,quality,ru,satisfied,0.8638,
-t108,"Воняет, а так теплая, хорошая.",quality,ru,satisfied,0.691,
-t109,"Качество жақсы, қысып тұрмайды, жүні түспейді. Бойым 167 см, S размер келіп тұр.",satisfied,mixed,quality,0.9721,
-t110,"Кардиган пришел раньше срока, спасибо за быструю доставку. На свой 40-42 заказала размер 50, подошел идеально.",satisfied,ru,wrong_item,0.9342,
+t1,"Шло очень долго, качество так себе, очень тонкое, фасон не как на фото.",quality,ru,appearance,0.832,Several complaints / close class boundary (rules pick one by priority)
+t3,"Платье очень плохого качества, если честно, просвечивает и явно не как на фото.",quality,ru,appearance,0.487,Several complaints / close class boundary (rules pick one by priority)
+t7,"Шынымен, суреттегідей емес, өте қысқа, материалы суық, ұнамады.",quality,kk,appearance,0.9224,Several complaints / close class boundary (rules pick one by priority)
+t9,"Милое, легонькое платье, размер.",satisfied,ru,size_fit,0.6895,"Keyword trap: a topic word (size, quality, photo) appears in a review that is not a complaint about it"
+t11,Просто вау.,satisfied,ru,size_fit,0.72,Very short or wording never seen in synthetic training data
+t12,"Вещь очень неприхотлива в быту. Ухаживать за ней легко, что значительно экономит время.",satisfied,ru,quality,0.4471,Very short or wording never seen in synthetic training data
+t13,"Размер маломерки, но платье очень классное, за свою цену.",size_fit,ru,satisfied,0.6849,Praise + one complaint: the model followed the praise or the wrong part
+t17,Продают некачественные товары.,quality,ru,wrong_item,0.4669,Very short or wording never seen in synthetic training data
+t25,"Үлкен рақмет Каспидің, сотрудниктеріне. Мың, алғыс. Еңбектері жемісті болсын. Уақытынан ерте келді. Размер точно. Әдемі аяқта күшті көрінеді. Алсаңыздар өкінбейсіздер.",satisfied,mixed,appearance,0.9619,"Keyword trap: a topic word (size, quality, photo) appears in a review that is not a complaint about it"
+t26,"размер в размер, күшті.",satisfied,mixed,size_fit,0.9734,"Keyword trap: a topic word (size, quality, photo) appears in a review that is not a complaint about it"
+t28,"Өлшемі тура келді, түрі де әдемі, удобно жүргенге.",satisfied,mixed,wrong_item,0.7942,"Keyword trap: a topic word (size, quality, photo) appears in a review that is not a complaint about it"
+t30,"Ұнады, но аяқтан салбырап түсе береді.",size_fit,mixed,quality,0.9389,Praise + one complaint: the model followed the praise or the wrong part
+t33,"Заказала 46 размер, капюшона нет и куртка тонкая, карманы бы побольше были, а так подошла в размер.",wrong_item,ru,size_fit,0.9278,Several complaints / close class boundary (rules pick one by priority)
+t37,"Ұнады, уақытында келді товарым. Алуға тұрарлықтай пиджак.",satisfied,mixed,size_fit,0.8823,"Keyword trap: a topic word (size, quality, photo) appears in a review that is not a complaint about it"
+t43,"Куртка в основном хорошая, но есть один нюанс, капюшон слишком маленький, шею прям сжимает.",size_fit,ru,quality,0.8768,Praise + one complaint: the model followed the praise or the wrong part
+t46,"Отправили не ту куртку, что на фото. Думала, не критично, но куртка, которую получила, вообще не держит тепло.",wrong_item,ru,quality,0.3576,Several complaints / close class boundary (rules pick one by priority)
+t48,"Үлкен размер келді, куртка жұқа, қалың, емес.",quality,mixed,size_fit,0.7236,Several complaints / close class boundary (rules pick one by priority)
+t49,Куртка жұқа и үлкен.,quality,mixed,size_fit,0.9662,Several complaints / close class boundary (rules pick one by priority)
+t55,"Өте керемет пуховик, сапасы жоғары. Сатушы хабарласып, қажетті размерді жіберді. Бәрі келіп кетті. Рақмет. Ойланып жүрген адамдарға айтарым, еш өкінбейсіздер, алыңыздар!",satisfied,mixed,wrong_item,0.8876,"Keyword trap: a topic word (size, quality, photo) appears in a review that is not a complaint about it"
+t56,"Отличный товар, но мне мало! Выбрала другой размер.",size_fit,ru,wrong_item,0.6114,size_fit vs wrong_item: the model cannot tell who made the mistake
+t57,"Куртка внешне неплохая, но её невозможно носить, перья лезут и изнутри, и снаружи, колются, вся одежда в перьях. Надеялись, что это временно, пока она новая, но с каждой ноской перьев все больше. Очень жаль.",quality,ru,size_fit,0.6241,Very short or wording never seen in synthetic training data
+t58,"Куртка хорошая, но вся одежда в перьях!",quality,ru,size_fit,0.8066,Very short or wording never seen in synthetic training data
+t60,"Неплохая, маломерит минус один размер, мне живот впритык, идеально было бы 56, но времени менять нет. Пошита визуально хорошо, много карманов в стиле европейских брендов, тонкая, по ощущениям до 5-10 мороза край, она больше демисезонная и на осень - еврозмму, в общем доволен.",size_fit,ru,wrong_item,0.4052,Praise + one complaint: the model followed the praise or the wrong part
+t62,"Не очень и размер не подходит хоть и 41 купила, но качество по цене пойдет.",size_fit,ru,quality,0.9176,Praise + one complaint: the model followed the praise or the wrong part
+t64,"Размер маломерит, но хороший, как на фото.",size_fit,ru,appearance,0.9553,Praise + one complaint: the model followed the praise or the wrong part
+t65,"Товар соответствует описанию, размер подошел. В некоторых местах торчат нитки. В принципе соответствует цене.",satisfied,ru,quality,0.9835,Debatable gold label
+t70,"Өте жақсы, сапасы ұнады, но сәл тарлау.",size_fit,mixed,quality,0.9764,Praise + one complaint: the model followed the praise or the wrong part
+t71,"За такую цену очень красивый и качественный пиджак. Размер маломерка: 48 размер заказала 54, как раз.",satisfied,ru,wrong_item,0.9566,"Keyword trap: a topic word (size, quality, photo) appears in a review that is not a complaint about it"
+t74,Фасоны фотодағыдай матасы қатты ұнамады арзан көрінеді әрі жұқа.,quality,kk,appearance,0.9835,Several complaints / close class boundary (rules pick one by priority)
+t83,Қателесіп кеткенмін. Маған ұнады. Үлкен кісіге жазға жақсы. Тойда бата бергенге керемет. Дәл уақытында келді. Каспийге үлкен рақмет.,satisfied,kk,quality,0.8748,Very short or wording never seen in synthetic training data
+t84,"Өлшемі келмейді, 56 тапсырғанмын.",size_fit,kk,wrong_item,0.9805,size_fit vs wrong_item: the model cannot tell who made the mistake
+t86,"Товар отличается от прилагаемого фото. Присутствует пояс с перелинкой. На фото рукава более свободные, с зубчатыми краями. То, что прислали, рукава заужены. Разочарована таким халатным отношением продавца.",wrong_item,ru,appearance,0.7613,Several complaints / close class boundary (rules pick one by priority)
+t87,"Заказала 44 р. Пришел 50. Возврат оформлять не стала, подарила маме. Качество неплохое.",wrong_item,ru,quality,0.7737,"Keyword trap: a topic word (size, quality, photo) appears in a review that is not a complaint about it"
+t90,"Цвет вообще не соответствует фотке. Очень большой, хотя заказала я 40-й размер.",size_fit,ru,wrong_item,0.9333,Several complaints / close class boundary (rules pick one by priority)
+t91,"42 бергем, үлкен боп калды.",size_fit,kk,quality,0.9732,size_fit vs wrong_item: the model cannot tell who made the mistake
+t93,"Сұр бергем, қара келіп тұр.",wrong_item,kk,size_fit,0.5532,size_fit vs wrong_item: the model cannot tell who made the mistake
+t97,"Суреттегіден басқа материалы, түймелері де, түсі де, тігістері де ұқсамайды, алуға кеңес бермеймін.",appearance,kk,quality,0.9473,Several complaints / close class boundary (rules pick one by priority)
+t99,"Кофту заказывала дочке. Качество нормально, но узоры разные. Когда кофта растегнута сразу заметно: ткань на рукаве и вдоль пуговицы отличаются. Я считаю это не красиво.",appearance,ru,quality,0.9853,Several complaints / close class boundary (rules pick one by priority)
+t102,"Отлично смотрится, доставили быстро.",satisfied,ru,quality,0.9372,"Keyword trap: a topic word (size, quality, photo) appears in a review that is not a complaint about it"
+t103,Качество не такое как на фото.,quality,ru,satisfied,0.8638,Debatable gold label
+t108,"Воняет, а так теплая, хорошая.",quality,ru,satisfied,0.691,Praise + one complaint: the model followed the praise or the wrong part
+t109,"Качество жақсы, қысып тұрмайды, жүні түспейді. Бойым 167 см, S размер келіп тұр.",satisfied,mixed,quality,0.9721,"Keyword trap: a topic word (size, quality, photo) appears in a review that is not a complaint about it"
+t110,"Кардиган пришел раньше срока, спасибо за быструю доставку. На свой 40-42 заказала размер 50, подошел идеально.",satisfied,ru,wrong_item,0.9342,"Keyword trap: a topic word (size, quality, photo) appears in a review that is not a complaint about it"
