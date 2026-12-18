@@ -1,0 +1,4 @@
+config,n_seeds,val_f1_mean,val_f1_std,test_f1_mean,test_f1_std,test_acc_mean,test_acc_std
+lstm_len128,3,0.3266,0.0454,0.4841,0.035,0.5697,0.0367
+tf_len128_frozen,1,0.3229,,,,,
+tf_len128_full,3,0.4582,0.0105,0.5494,0.01,0.6091,0.0091

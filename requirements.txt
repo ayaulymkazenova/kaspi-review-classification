@@ -1,7 +1,7 @@
-# Перезапишите точными версиями из Colab (ячейка 6 в ноутбуке)
-torch
-transformers
-scikit-learn
-pandas
-numpy
-matplotlib
+matplotlib==3.10.0
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+tokenizers==0.23.3
+torch==2.14.1+cu130
+transformers==5.24.1
