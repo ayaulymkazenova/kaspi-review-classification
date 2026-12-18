@@ -1,7 +1,7 @@
-"""Базовая модель: двунаправленная LSTM, обучается с нуля.
+"""Baseline: bidirectional LSTM trained from scratch.
 
-Пример:  python src/train_lstm.py --seed 42            (только train/val, для выбора настроек)
-         python src/train_lstm.py --seed 42 --eval_test (финальный запуск: ещё и предсказания на тесте)
+Example: python src/train_lstm.py --seed 42            (train/val only, for choosing settings)
+         python src/train_lstm.py --seed 42 --eval_test (final run: also predicts the test set)
 """
 import argparse
 import json
@@ -24,7 +24,7 @@ PAD, UNK = 0, 1
 
 
 def tokenize(text):
-    """Словная токенизация: нижний регистр, слова из букв/цифр (кириллица и казахские буквы тоже)."""
+    """Word tokenization: lower case, words made of letters/digits (Cyrillic and Kazakh letters too)."""
     return re.findall(r"\w+", str(text).lower().replace("ё", "е"))
 
 
@@ -38,7 +38,7 @@ def build_vocab(texts, min_freq=2):
 
 
 def encode(texts, vocab, max_len):
-    """Текст -> список индексов фиксированной длины (обрезаем или дополняем нулями)."""
+    """Text -> fixed-length list of ids (truncate or pad with zeros)."""
     ids = np.zeros((len(texts), max_len), dtype=np.int64)
     lengths = np.zeros(len(texts), dtype=np.int64)
     for i, t in enumerate(texts):
@@ -59,9 +59,9 @@ class LSTMClassifier(nn.Module):
     def forward(self, ids, lengths):
         x = self.embedding(ids)                                   # (batch, seq, emb)
         packed = nn.utils.rnn.pack_padded_sequence(x, lengths.cpu(), batch_first=True, enforce_sorted=False)
-        _, (h, _) = self.lstm(packed)                             # h: (2, batch, hidden) — прямое и обратное направления
+        _, (h, _) = self.lstm(packed)                             # h: (2, batch, hidden) — forward and backward directions
         h = torch.cat([h[0], h[1]], dim=1)                        # (batch, 2*hidden)
-        return self.fc(self.dropout(h))                           # логиты (batch, n_classes)
+        return self.fc(self.dropout(h))                           # logits (batch, n_classes)
 
 
 def predict(model, ids, lengths, dev, batch_size=128):
@@ -82,7 +82,7 @@ def main():
     p.add_argument("--epochs", type=int, default=20)
     p.add_argument("--lr", type=float, default=1e-3)
     p.add_argument("--batch_size", type=int, default=32)
-    p.add_argument("--patience", type=int, default=4, help="ранняя остановка по val macro-F1")
+    p.add_argument("--patience", type=int, default=4, help="early stopping on val macro-F1")
     p.add_argument("--eval_test", action="store_true")
     p.add_argument("--notes", default="")
     args = p.parse_args()
@@ -94,7 +94,7 @@ def main():
         set_seed(args.seed)
         dev = device()
         train, val = load_split(TRAIN_PATH), load_split(VAL_PATH)
-        vocab = build_vocab(train["text"])          # словарь только по train — иначе утечка
+        vocab = build_vocab(train["text"])          # vocabulary from train only, otherwise leakage
         Xtr, Ltr = encode(train["text"], vocab, args.max_len)
         Xva, Lva = encode(val["text"], vocab, args.max_len)
         ytr = torch.tensor(train["y"].values)
@@ -115,13 +115,13 @@ def main():
                 logits = model(Xtr[b].to(dev), Ltr[b])
                 loss = loss_fn(logits, ytr[b].to(dev))
                 optimizer.zero_grad()
-                loss.backward()                      # обратное распространение ошибки
+                loss.backward()                      # backpropagation
                 nn.utils.clip_grad_norm_(model.parameters(), 1.0)
                 optimizer.step()
                 total += loss.item() * len(b)
             train_loss = total / len(Xtr)
 
-            # валидация: loss и метрики
+            # validation: loss and metrics
             model.eval()
             with torch.no_grad():
                 val_logits = torch.cat([model(Xva[i:i + 128].to(dev), Lva[i:i + 128]) for i in range(0, len(Xva), 128)])
@@ -136,7 +136,7 @@ def main():
             else:
                 bad += 1
                 if bad >= args.patience:
-                    print("Ранняя остановка")
+                    print("Early stopping")
                     break
 
         model.load_state_dict(best_state)
@@ -155,7 +155,7 @@ def main():
             tm = compute_metrics(test["y"], preds)
             save_predictions(test, preds, probs, os.path.join(RESULTS, "predictions", f"{run_id}_test.csv"))
             row.update(test_accuracy=round(tm["accuracy"], 4), test_macro_f1=round(tm["macro_f1"], 4))
-            # сохраняем веса и словарь для демо
+            # save weights and vocabulary for the demo
             out = os.path.join(RESULTS, "models", run_id)
             os.makedirs(out, exist_ok=True)
             torch.save(model.state_dict(), os.path.join(out, "model.pt"))

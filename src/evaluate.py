@@ -1,9 +1,9 @@
-"""Считает все метрики ТОЛЬКО из сохранённых файлов предсказаний (модель не нужна).
+"""Compute all metrics ONLY from saved prediction files (no model needed).
 
-Пример:
+Example:
   python src/evaluate.py results/predictions/tf_len128_full_s42_test.csv
-Выводит accuracy, macro-F1, отчёт по классам, метрики по языкам, рисует матрицу ошибок
-и сохраняет все ошибки в results/errors_<имя>.csv (колонку cause заполняете вы сами).
+Prints accuracy, macro-F1, per-class report and per-language metrics, draws the confusion matrix
+and saves all errors to results/errors_<name>.csv (fill in the cause column by hand).
 """
 import os
 import sys
@@ -17,7 +17,7 @@ from sklearn.metrics import ConfusionMatrixDisplay, classification_report, confu
 sys.path.insert(0, os.path.dirname(__file__))
 from common import LABELS, RESULTS, compute_metrics
 
-MIN_GROUP = 20  # по заданию: если в языковой группе < 20 отзывов, число не приводим, а разбираем примеры
+MIN_GROUP = 20  # assignment rule: if a language group has < 20 reviews, do not quote a score, analyse examples
 
 
 def evaluate(path):
@@ -29,10 +29,10 @@ def evaluate(path):
     print(classification_report(y, p, labels=LABELS, zero_division=0, digits=3))
 
     if "lang" in df.columns:
-        print("По языкам:")
+        print("By language:")
         for lang, g in df.groupby("lang"):
             if len(g) < MIN_GROUP:
-                print(f"  {lang}: n={len(g)} — меньше {MIN_GROUP}, метрику не приводим, разбираем примеры")
+                print(f"  {lang}: n={len(g)} — fewer than {MIN_GROUP}, no score quoted, analyse examples")
             else:
                 gm = compute_metrics(g["label"], g["pred"])
                 print(f"  {lang}: n={len(g)}  accuracy={gm['accuracy']:.3f}  macro-F1={gm['macro_f1']:.3f}")
@@ -47,9 +47,9 @@ def evaluate(path):
     plt.close(fig)
 
     errors = df[y != p].copy()
-    errors["cause"] = ""   # заполните вручную: сленг, смесь языков, несколько проблем в одном отзыве, сарказм...
+    errors["cause"] = ""   # fill by hand: slang, language mix, several problems in one review, sarcasm...
     errors.to_csv(os.path.join(RESULTS, f"errors_{name}.csv"), index=False)
-    print(f"Ошибок: {len(errors)} -> results/errors_{name}.csv")
+    print(f"Errors: {len(errors)} -> results/errors_{name}.csv")
     return m
 
 

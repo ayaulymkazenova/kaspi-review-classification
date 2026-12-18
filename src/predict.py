@@ -1,6 +1,6 @@
-"""Демо: предсказание для нового отзыва.
+"""Demo: prediction for a new review.
 
-  python src/predict.py --model_dir results/models/tf_len128_full_s42 "Курьер опоздал на 3 дня"
+  python src/predict.py --model_dir results/models/tf_len128_full_s42 "Маломерит, свой размер тесный"
 """
 import argparse
 import json

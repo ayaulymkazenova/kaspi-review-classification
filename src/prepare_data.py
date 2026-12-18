@@ -1,13 +1,13 @@
-"""Готовит train/val из обучающего пула и проверяет утечки в тестовый набор.
+"""Builds train/val and checks for leakage into the test set.
 
-Запуск: python src/prepare_data.py --seed 42
+Run: python src/prepare_data.py --seed 42
 
-Что делает:
-1. Убирает пустые отзывы и точные дубликаты (после нормализации) внутри пула.
-2. Убирает из пула всё, что совпадает или почти совпадает с тестовым набором.
-3. Делит пул на train/val (85/15) так, чтобы отзывы одного автора были в одной части,
-   и пропорции классов были примерно одинаковые.
-4. Печатает отчёт о проверке утечек.
+What it does:
+1. Removes empty reviews and exact duplicates (after normalization) inside the pool.
+2. Removes from the pool everything that matches or nearly matches the test set.
+3. Uses the real Ozon reviews in data/val/val_real.csv as validation (if the file exists),
+   otherwise splits the pool 85/15 by author and class.
+4. Prints a leakage report.
 """
 import argparse
 import os
@@ -33,26 +33,26 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--pool", default=os.path.join(ROOT, "data", "train", "train_pool.csv"))
     parser.add_argument("--seed", type=int, default=42)
-    parser.add_argument("--near_dup", type=float, default=0.8, help="порог Жаккара для почти-дубликатов")
+    parser.add_argument("--near_dup", type=float, default=0.8, help="Jaccard threshold for near-duplicates")
     args = parser.parse_args()
 
     pool = pd.read_csv(args.pool)
     test = pd.read_csv(TEST_PATH)
-    print(f"Пул: {len(pool)} отзывов, тест: {len(test)} отзывов")
+    print(f"Pool: {len(pool)} reviews, test: {len(test)} reviews")
 
-    # --- 1. Чистка пула ---
+    # --- 1. Clean the pool ---
     pool = pool.dropna(subset=["text", "label"])
     pool = pool[pool["label"].isin(LABELS)]
     pool["norm"] = pool["text"].map(normalize_text)
     pool = pool[pool["norm"].str.len() > 0]
     before = len(pool)
     pool = pool.drop_duplicates(subset="norm")
-    print(f"Удалено точных дубликатов в пуле: {before - len(pool)}")
+    print(f"Exact duplicates removed from pool: {before - len(pool)}")
 
-    # --- 2. Проверка утечки тест -> пул ---
+    # --- 2. Leakage check test -> pool ---
     test_norm = set(test["text"].map(normalize_text))
     exact = pool["norm"].isin(test_norm)
-    print(f"Точных совпадений пула с тестом (удаляются из пула): {exact.sum()}")
+    print(f"Exact pool/test matches (removed from pool): {exact.sum()}")
     pool = pool[~exact]
 
     test_grams = [char_ngrams(t) for t in test["text"]]
@@ -61,17 +61,17 @@ def main():
         g = char_ngrams(text)
         if any(jaccard(g, tg) >= args.near_dup for tg in test_grams):
             near_idx.append(idx)
-    print(f"Почти-дубликатов теста в пуле (Жаккар >= {args.near_dup}, удаляются): {len(near_idx)}")
+    print(f"Near-duplicates of test in pool (Jaccard >= {args.near_dup}, removed): {len(near_idx)}")
     pool = pool.drop(index=near_idx)
 
-    # Дубликаты внутри теста
+    # Duplicates inside the test set
     dup_test = test["text"].map(normalize_text).duplicated().sum()
-    print(f"Дубликатов внутри теста: {dup_test} (должно быть 0)")
+    print(f"Duplicates inside test: {dup_test} (must be 0)")
 
-    # --- 3. Разбиение train/val с группами по автору ---
+    # --- 3. Train/val split ---
     if "author_id" not in pool.columns:
         pool["author_id"] = ""
-    # если автор неизвестен, каждый отзыв = своя группа
+    # if the author is unknown, every review is its own group
     groups = pool["author_id"].fillna("").astype(str)
     groups = groups.where(groups != "", "row_" + pool.index.astype(str))
     if "lang" not in pool.columns:
@@ -81,21 +81,21 @@ def main():
 
     val_real_path = os.path.join(ROOT, "data", "val", "val_real.csv")
     if os.path.exists(val_real_path):
-        # Валидация = реальные отзывы с Ozon (другой источник, чем тест), train = весь синтетический пул
+        # Validation = real Ozon reviews (a different source than test), train = the whole synthetic pool
         val = pd.read_csv(val_real_path)
         val_norm = val["text"].map(normalize_text)
         bad = val_norm.isin(test_norm) | val["text"].map(
             lambda t: any(jaccard(char_ngrams(t), tg) >= args.near_dup for tg in test_grams))
-        print(f"Отзывов val, похожих на тест (удаляются): {bad.sum()}")
+        print(f"Val reviews similar to test (removed): {bad.sum()}")
         val = val[~bad]
         train = pool
-        print("Общих авторов между train и val: 0 (train синтетический)")
+        print("Shared authors between train and val: 0 (train is synthetic)")
     else:
-        splitter = StratifiedGroupKFold(n_splits=7, shuffle=True, random_state=args.seed)  # 1/7 ≈ 15% на val
+        splitter = StratifiedGroupKFold(n_splits=7, shuffle=True, random_state=args.seed)  # 1/7 ≈ 15% for val
         train_idx, val_idx = next(splitter.split(pool, pool["label"], groups))
         train, val = pool.iloc[train_idx], pool.iloc[val_idx]
         overlap_groups = set(groups.iloc[train_idx]) & set(groups.iloc[val_idx])
-        print(f"Общих авторов между train и val: {len(overlap_groups)} (должно быть 0)")
+        print(f"Shared authors between train and val: {len(overlap_groups)} (must be 0)")
 
     cols = ["id", "text", "label", "lang", "source", "author_id", "synthetic"]
     val = val.assign(**{c: val.get(c, "") for c in cols if c not in val.columns})
@@ -103,16 +103,16 @@ def main():
     train[cols].to_csv(TRAIN_PATH, index=False)
     val[cols].to_csv(VAL_PATH, index=False)
 
-    print("\nРаспределение классов:")
+    print("\nClass distribution:")
     table = pd.DataFrame({
         "train": train["label"].value_counts(),
         "val": val["label"].value_counts(),
         "test": test["label"].value_counts(),
     }).reindex(LABELS).fillna(0).astype(int)
     print(table)
-    print("\nЯзыки в тесте:")
+    print("\nLanguages in test:")
     print(test["lang"].value_counts())
-    print(f"\nСохранено: {TRAIN_PATH} ({len(train)}), {VAL_PATH} ({len(val)})")
+    print(f"\nSaved: {TRAIN_PATH} ({len(train)}), {VAL_PATH} ({len(val)})")
 
 
 if __name__ == "__main__":

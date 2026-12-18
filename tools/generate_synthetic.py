@@ -1,15 +1,15 @@
-"""Генерация СИНТЕТИЧЕСКИХ обучающих отзывов (все помечены synthetic=1).
+"""Generates SYNTHETIC training reviews (all marked synthetic=1).
 
-Отзывы собираются из фраз, написанных ИИ (Claude) по правилам разметки из README:
-[вступление] + [основная фраза класса] + [концовка]. Тестовый набор при генерации не использовался.
-Запуск: python generate_synthetic.py --n 1100 --seed 0 --out data/train/train_pool.csv
+Reviews are built from phrases written with an AI assistant (Claude) following the labeling rules in the README:
+[opening] + [main class phrase] + [closing]. The test set was not used for generation.
+Run: python tools/generate_synthetic.py --n 1100 --seed 0 --out data/train/train_pool.csv
 """
 import argparse
 import random
 
 import pandas as pd
 
-# ---------------- русские фразы ----------------
+# ---------------- Russian phrases ----------------
 RU = {
     "quality": [
         "после первой стирки села и вся в катышках", "шов на боку разошёлся через неделю",
@@ -68,7 +68,7 @@ RU_PRODUCTS = [("платье", "платье"), ("куртка", "куртку"
                ("джинсы", "джинсы"), ("кроссовки", "кроссовки"), ("туфли", "туфли"), ("пиджак", "пиджак"),
                ("свитер", "свитер"), ("юбка", "юбку"), ("пальто", "пальто"), ("ботинки", "ботинки")]
 
-# ---------------- казахские фразы ----------------
+# ---------------- Kazakh phrases ----------------
 KK = {
     "quality": [
         "бірінші жуғаннан кейін отырып қалды", "тігісі бір аптада сөгіліп кетті", "матасы өте жұқа, ішін көрсетеді",
@@ -110,7 +110,7 @@ KK_CLOSE_POS = ["", "", "", "Рақмет.", "Кеңес беремін.", "Са
 KK_PRODUCTS = [("көйлек", "көйлек"), ("шалбар", "шалбар"), ("етік", "етік"), ("пальто", "пальто"),
                ("жейде", "жейде"), ("аяқ киім", "аяқ киім")]
 
-# ---------------- смешанные вставки (русские слова/фразы внутри казахского текста) ----------------
+# ---------------- mixed: Russian words/phrases inside Kazakh text ----------------
 MIX_JOIN = [" но ", ", но ", " бірақ ", ". А так "]
 MIX_RU_TAIL = {"quality": ["качество ужас", "швы кривые", "нитки торчат"],
                "appearance": ["цвет вообще другой", "на фото лучше"],
@@ -126,7 +126,7 @@ def cap(s):
 
 def make_ru(label, rng):
     core = rng.choice(RU[label])
-    if label != "satisfied" and rng.random() < 0.35:       # похвала + жалоба (правило 2)
+    if label != "satisfied" and rng.random() < 0.35:       # praise + complaint (rule 2)
         core = f"{rng.choice(RU_PRAISE)}, но {core}"
     nom, acc = rng.choice(RU_PRODUCTS)
     close = RU_CLOSE_POS if label == "satisfied" else RU_CLOSE_NEG
@@ -145,12 +145,12 @@ def make_kk(label, rng):
 
 
 def make_mixed(label, rng):
-    if rng.random() < 0.5:   # казахская основа + русский хвост
-        first = rng.choice(KK["satisfied"][:8])  # короткие похвалы
+    if rng.random() < 0.5:   # Kazakh base + Russian tail
+        first = rng.choice(KK["satisfied"][:8])  # short praise phrases
         if label == "satisfied":
             return cap(first) + rng.choice(MIX_JOIN[3:]) + rng.choice(MIX_RU_TAIL["satisfied"]) + "."
         return cap(first) + rng.choice(MIX_JOIN[:2]) + rng.choice(MIX_RU_TAIL[label]) + "."
-    # русская похвала + казахская жалоба
+    # Russian praise + Kazakh complaint
     if label == "satisfied":
         return cap(rng.choice(RU["satisfied"])) + ", " + rng.choice(KK["satisfied"]) + "."
     return cap(rng.choice(RU_PRAISE)) + ", бірақ " + rng.choice(KK[label]) + "."

@@ -1,6 +1,6 @@
-"""Сводка по журналу: среднее и стандартное отклонение по 3 сидам + кривые потерь.
+"""Summary of the log: mean and standard deviation over 3 seeds + loss curves.
 
-Запуск: python src/summarize.py
+Run: python src/summarize.py
 """
 import glob
 import os
@@ -18,9 +18,9 @@ from common import LOG_PATH, RESULTS
 def main():
     log = pd.read_csv(LOG_PATH)
     ok = log[log["status"] == "ok"].copy()
-    # конфигурация = run_id без сида
+    # configuration = run_id without the seed
     ok["config"] = ok["run_id"].str.replace(r"_s\d+$", "", regex=True)
-    # последний запуск каждого run_id (если что-то перезапускали)
+    # keep the last run of each run_id (if something was rerun)
     ok = ok.drop_duplicates(subset="run_id", keep="last")
 
     agg = ok.groupby("config").agg(
@@ -32,7 +32,7 @@ def main():
     print(agg.to_string())
     agg.to_csv(os.path.join(RESULTS, "summary.csv"))
 
-    # кривые потерь: одна картинка на конфигурацию, все сиды
+    # loss curves: one figure per configuration, all seeds
     os.makedirs(os.path.join(RESULTS, "plots"), exist_ok=True)
     for config in agg.index:
         files = sorted(glob.glob(os.path.join(RESULTS, "history", f"{config}_s*.csv")))
@@ -44,14 +44,14 @@ def main():
             seed = f.rsplit("_s", 1)[1].replace(".csv", "")
             ax.plot(h["epoch"], h["train_loss"], color=f"C{i}", label=f"train s{seed}")
             ax.plot(h["epoch"], h["val_loss"], color=f"C{i}", linestyle="--", label=f"val s{seed}")
-        ax.set_xlabel("эпоха")
+        ax.set_xlabel("epoch")
         ax.set_ylabel("cross-entropy loss")
         ax.set_title(config)
         ax.legend(fontsize=7)
         fig.tight_layout()
         fig.savefig(os.path.join(RESULTS, "plots", f"loss_{config}.png"), dpi=150)
         plt.close(fig)
-    print("Графики: results/plots/")
+    print("Plots: results/plots/")
 
 
 if __name__ == "__main__":

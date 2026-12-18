@@ -1,9 +1,9 @@
-"""Дообучение предобученного многоязычного Transformer.
+"""Fine-tuning a pretrained multilingual Transformer.
 
-Примеры:
-  python src/train_transformer.py --seed 42                      # всё дообучается
-  python src/train_transformer.py --seed 42 --freeze             # энкодер заморожен, учится только голова
-  python src/train_transformer.py --seed 42 --eval_test          # финальный запуск с предсказаниями на тесте
+Examples:
+  python src/train_transformer.py --seed 42                      # everything is fine-tuned
+  python src/train_transformer.py --seed 42 --freeze             # encoder frozen, only the head is trained
+  python src/train_transformer.py --seed 42 --eval_test          # final run with test predictions
 """
 import argparse
 import os
@@ -27,7 +27,7 @@ def encode(tokenizer, texts, max_len):
 
 
 def run_eval(model, enc, dev, batch_size=64):
-    """Возвращает логиты для всех примеров."""
+    """Return logits for all examples."""
     model.eval()
     out = []
     with torch.no_grad():
@@ -42,7 +42,7 @@ def main():
     p.add_argument("--model_name", default=DEFAULT_MODEL)
     p.add_argument("--seed", type=int, default=42)
     p.add_argument("--max_len", type=int, default=128)
-    p.add_argument("--freeze", action="store_true", help="заморозить предобученный энкодер")
+    p.add_argument("--freeze", action="store_true", help="freeze the pretrained encoder")
     p.add_argument("--epochs", type=int, default=None)
     p.add_argument("--lr", type=float, default=None)
     p.add_argument("--batch_size", type=int, default=16)
@@ -50,7 +50,7 @@ def main():
     p.add_argument("--save_model", action="store_true")
     p.add_argument("--notes", default="")
     args = p.parse_args()
-    # замороженному энкодеру нужен больший lr и больше эпох: учится только маленькая голова
+    # a frozen encoder needs a larger lr and more epochs: only the small head learns
     lr = args.lr or (1e-3 if args.freeze else 3e-5)
     epochs = args.epochs or (10 if args.freeze else 5)
 
@@ -66,13 +66,13 @@ def main():
         model = AutoModelForSequenceClassification.from_pretrained(
             args.model_name, num_labels=len(LABELS),
             id2label=dict(enumerate(LABELS)), label2id={l: i for i, l in enumerate(LABELS)},
-            ignore_mismatched_sizes=True).to(dev)   # новая голова классификации на наши классы
+            ignore_mismatched_sizes=True).to(dev)   # new classification head for our classes
 
         if args.freeze:
-            for param in model.base_model.parameters():   # энкодер не меняется
+            for param in model.base_model.parameters():   # the encoder does not change
                 param.requires_grad = False
         n_train = sum(p.numel() for p in model.parameters() if p.requires_grad)
-        print(f"Обучаемых параметров: {n_train:,}")
+        print(f"Trainable parameters: {n_train:,}")
 
         enc_tr = encode(tokenizer, train["text"], args.max_len)
         enc_va = encode(tokenizer, val["text"], args.max_len)
@@ -109,7 +109,7 @@ def main():
             m = compute_metrics(yva.numpy(), val_logits.argmax(1).numpy())
             history.append({"epoch": epoch, "train_loss": train_loss, "val_loss": val_loss, **{f"val_{k}": v for k, v in m.items()}})
             print(f"epoch {epoch}: train_loss={train_loss:.4f} val_loss={val_loss:.4f} val_macro_f1={m['macro_f1']:.4f}")
-            if m["macro_f1"] > best_f1:   # выбор эпохи только по валидации
+            if m["macro_f1"] > best_f1:   # the epoch is chosen on validation only
                 best_f1, best_epoch = m["macro_f1"], epoch
                 best_state = {k: v.detach().cpu().clone() for k, v in model.state_dict().items()}
 

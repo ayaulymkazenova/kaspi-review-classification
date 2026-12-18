@@ -1,4 +1,4 @@
-"""Общие функции: метки классов, сиды, метрики, журнал экспериментов."""
+"""Shared helpers: class labels, seeds, metrics, experiment log."""
 import csv
 import os
 import random
@@ -10,8 +10,8 @@ import pandas as pd
 import torch
 from sklearn.metrics import accuracy_score, f1_score
 
-# Категории. Порядок важен: индекс в списке = номер класса.
-# Если меняете категории, меняйте их здесь и в README (правила разметки).
+# Categories. Order matters: index in this list = class id.
+# If you change the categories, change them here and in the README (labeling rules).
 LABELS = ["quality", "appearance", "size_fit", "wrong_item", "satisfied"]
 LABEL2ID = {name: i for i, name in enumerate(LABELS)}
 
@@ -21,14 +21,14 @@ TRAIN_PATH = os.path.join(ROOT, "data", "splits", "train.csv")
 VAL_PATH = os.path.join(ROOT, "data", "splits", "val.csv")
 RESULTS = os.path.join(ROOT, "results")
 LOG_PATH = os.path.join(RESULTS, "experiment_log.csv")
-for _sub in ["history", "predictions", "plots"]:          # папки для результатов создаются сами
+for _sub in ["history", "predictions", "plots"]:          # result folders are created automatically
     os.makedirs(os.path.join(RESULTS, _sub), exist_ok=True)
 
 KAZAKH_LETTERS = set("әғқңөұүһіӘҒҚҢӨҰҮҺІ")
 
 
 def set_seed(seed):
-    """Фиксируем все источники случайности, чтобы результат повторялся."""
+    """Fix every source of randomness so that a run can be repeated."""
     random.seed(seed)
     np.random.seed(seed)
     torch.manual_seed(seed)
@@ -38,14 +38,14 @@ def set_seed(seed):
 
 
 def normalize_text(text):
-    """Нормализация для поиска дубликатов: нижний регистр, без пунктуации и лишних пробелов."""
+    """Normalization for duplicate search: lower case, no punctuation, single spaces."""
     text = str(text).lower().replace("ё", "е")
     text = re.sub(r"[^\w\s]", " ", text)
     return re.sub(r"\s+", " ", text).strip()
 
 
 def guess_lang(text):
-    """Грубая подсказка языка по буквам. Для тестового набора язык ставится ВРУЧНУЮ."""
+    """Rough language guess from letters. In the test set the language is labeled BY HAND."""
     letters = [c for c in str(text) if c.isalpha()]
     if not letters:
         return "ru"
@@ -59,7 +59,7 @@ def load_split(path):
     df = pd.read_csv(path)
     unknown = set(df["label"]) - set(LABELS)
     if unknown:
-        raise ValueError(f"{path}: неизвестные метки {unknown}. Допустимы: {LABELS}")
+        raise ValueError(f"{path}: unknown labels {unknown}. Allowed: {LABELS}")
     df["y"] = df["label"].map(LABEL2ID)
     return df
 
@@ -67,7 +67,7 @@ def load_split(path):
 def compute_metrics(y_true, y_pred):
     return {
         "accuracy": accuracy_score(y_true, y_pred),
-        # macro-F1 = среднее F1 по классам, которые встречаются в y_true или y_pred (каждый класс весит одинаково)
+        # macro-F1 = mean F1 over classes present in y_true or y_pred (every class has equal weight)
         "macro_f1": f1_score(y_true, y_pred, average="macro", zero_division=0),
     }
 
@@ -90,7 +90,7 @@ LOG_FIELDS = [
 
 
 def log_run(row):
-    """Добавляет строку в журнал экспериментов (results/experiment_log.csv). Пишем ВСЕ запуски, включая упавшие."""
+    """Append a row to results/experiment_log.csv. ALL runs are logged, including failed ones."""
     os.makedirs(RESULTS, exist_ok=True)
     new_file = not os.path.exists(LOG_PATH)
     row = {k: row.get(k, "") for k in LOG_FIELDS}
@@ -103,7 +103,7 @@ def log_run(row):
 
 
 def save_predictions(df, preds, probs, path):
-    """Сохраняем предсказания, чтобы любую метрику можно было пересчитать без модели."""
+    """Save predictions so that every metric can be recomputed without the model."""
     out = df[["id", "text", "label"]].copy()
     if "lang" in df.columns:
         out["lang"] = df["lang"]

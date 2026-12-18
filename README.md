@@ -50,7 +50,6 @@ Language is labeled by hand: `kk`, `ru`, `mixed`. Names, phones, addresses and o
 | — kk | 7 | 1 | 5 | 1 | 9 | 23 |
 | — ru | 15 | 3 | 13 | 9 | 16 | 56 |
 | — mixed | 12 | 1 | 3 | 3 | 12 | 31 |
-| — kk / ru / mixed | | | | | | |
 
 **Training data are synthetic.** `data/train/train_pool.csv` has 1,100 generated reviews
 (all marked `synthetic=1`, `label_source=generated`). They were built by `tools/generate_synthetic.py` from short phrases
@@ -61,7 +60,7 @@ categories for Kazakh, Russian and mixed reviews, and real reviews are very unba
 I found few Kazakh reviews and few `appearance` / `wrong_item` complaints. Generated data gives every class and every
 language enough examples. Whether a model trained on such data works on real reviews is part of what the test set measures.
 
-**Validation data are real.** `data/val/val_real.csv` has 89 real Russian reviews of clothes from Ozon
+**Validation data are real.** `data/val/val_real.csv` has 88 real Russian reviews of clothes from Ozon
 (a different site than the test set).  Labels follow the same rules as the test set
 (column `note` explains hard cases). All model choices (epochs, frozen vs full fine-tuning) are made on this set.
 
